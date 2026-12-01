@@ -1,0 +1,16 @@
+{
+  "auction_rows": 1388,
+  "filters": {
+    "eligible": 847,
+    "floating": 32,
+    "indexed": 69,
+    "reopening": 440
+  },
+  "overnight_observations": 3653,
+  "uncompressed_sha256": {
+    "cash": "ea47060b1afdf6954b7b7dd66dde5eac8ef24e5efc18618d7c3ad3084bd8d328",
+    "curves": "ca25b34b55c3ba4d14bdb981fc38a401407acaffdbcba10b57f27ac78d409631",
+    "terms": "3b7273eb7ee879e07398f59d026821efdf6056850776102348916c66d5af59ee"
+  },
+  "yield_dates": 2499
+}
