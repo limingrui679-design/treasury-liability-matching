@@ -1,4 +1,6 @@
-# Treasury Liability Matching
+<h1 align="center">Treasury Liability Matching</h1>
+
+<p align="center"><a href="https://limingrui679-design.github.io/treasury-liability-matching/"><strong>Open the results explorer</strong></a> · <a href="comparisons/README.md">Reference comparison</a> · <a href=".github/workflows/verify.yml">Verification</a></p>
 
 A client has five fixed annual cash needs. An asset manager can buy a bond ladder, match duration, or purchase coupons and principal that fall due before each payment. This project compares those choices on identical inception budgets using U.S. Treasury security terms, Federal Reserve staff yield curves and historical overnight rates.
 
