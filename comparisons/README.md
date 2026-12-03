@@ -19,3 +19,11 @@ Install the reference environment with `python -m pip install -r comparisons/req
 To regenerate the full calendar replay, install the main project requirements in addition to QuantLib and run `python -m comparisons.calendar_sensitivity`. All 900 portfolio configurations use the original mandate for the relevant portfolio.
 
 [Upstream project](https://github.com/lballabio/QuantLib) · [Upstream source snapshot inspected](https://github.com/lballabio/QuantLib/tree/cead61b36a3ed9c9d123a65bca4f11298bdb82ce)
+
+### What does a month of payment-date protection cost?
+
+Rebuild the [published results](payment-dates.csv) from the repository root.
+
+```sh
+python -m comparisons.payment_dates
+```
