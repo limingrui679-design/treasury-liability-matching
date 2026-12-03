@@ -27,3 +27,5 @@ Rebuild the [published results](payment-dates.csv) from the repository root.
 ```sh
 python -m comparisons.payment_dates
 ```
+
+The payment-date study now takes its opening curve and contractual security schedules directly from an inception-only portfolio. It never requests a later yield curve or overnight accrual. Each of 16 cohorts requires four linear programs, one per date assumption. The 64 solutions reproduce the original table to its published precision.

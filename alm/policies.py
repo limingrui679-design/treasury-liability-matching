@@ -4,6 +4,24 @@ import numpy as np
 from scipy.optimize import linprog
 
 
+def dedicated_portfolio(ask, cumulative, liabilities):
+    """Return the minimum-cost feasible face amounts, reserve and inception cost."""
+    cost = np.r_[ask, 1.0]
+    matrix = np.column_stack([cumulative, np.ones(len(liabilities))])
+    solution = linprog(
+        cost,
+        A_ub=-matrix,
+        b_ub=-np.cumsum(liabilities),
+        bounds=(0, None),
+        method="highs",
+    )
+    if not solution.success:
+        raise RuntimeError(solution.message)
+    if np.min(matrix @ solution.x - np.cumsum(liabilities)) < -1e-5:
+        raise ValueError("unfunded dedication constraint")
+    return solution.x[:-1], float(solution.x[-1]), float(solution.fun)
+
+
 def construct(
     name,
     price,
@@ -33,22 +51,12 @@ def construct(
         face[lo] = (1 - w) * budget / ask[lo]
         face[hi] = w * budget / ask[hi]
     elif name == "dedication":
-        cost = np.r_[ask, 1.0]
-        matrix = np.column_stack([cumulative, np.ones(len(due))])
-        solution = linprog(
-            cost,
-            A_ub=-matrix,
-            b_ub=-np.cumsum(liabilities),
-            bounds=(0, None),
-            method="highs",
+        minimum_face, _, minimum_cost = dedicated_portfolio(
+            ask, cumulative, liabilities
         )
-        if not solution.success:
-            raise RuntimeError(solution.message)
-        if np.min(matrix @ solution.x - np.cumsum(liabilities)) < -1e-5:
-            raise ValueError("unfunded dedication constraint")
         # Scale down when the common budget is tight; keep excess capital in cash.
-        face = solution.x[:-1] * min(1.0, budget / solution.fun)
-        return face, max(0.0, budget - face @ ask), float(solution.fun)
+        face = minimum_face * min(1.0, budget / minimum_cost)
+        return face, max(0.0, budget - face @ ask), minimum_cost
     else:
         raise ValueError(name)
     return face, max(0.0, budget - face @ ask), None
