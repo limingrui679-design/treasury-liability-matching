@@ -13,3 +13,7 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r comparisons/requirements.txt
       - run: python -m comparisons.check
+      - name: Price protection against an earlier contractual payment schedule
+        run: |
+          python -m comparisons.payment_dates > "$RUNNER_TEMP/comparison.csv"
+          diff -u comparisons/payment-dates.csv "$RUNNER_TEMP/comparison.csv"
