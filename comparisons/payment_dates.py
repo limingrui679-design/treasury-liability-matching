@@ -6,8 +6,8 @@ from datetime import timedelta
 
 import numpy as np
 from alm.market import Market, last_business
-from alm.policies import construct
-from alm.study import Cohort, LIABILITIES
+from alm.policies import dedicated_portfolio
+from alm.study import InceptionPortfolio, LIABILITIES
 
 
 def cumulative_payments(cohort, advance):
@@ -27,18 +27,7 @@ def cumulative_payments(cohort, advance):
 
 
 def minimum(cohort, flows):
-    args = (
-        "dedication",
-        cohort.price,
-        cohort.duration,
-        cohort.maturities,
-        cohort.due,
-        flows,
-        LIABILITIES,
-        cohort.target_duration,
-    )
-    cost = construct(*args, cohort.liability_pv, 0.00025)[2]
-    face, cash, _ = construct(*args, cost, 0.00025)
+    face, cash, cost = dedicated_portfolio(cohort.price * 1.00025, flows, LIABILITIES)
     return cost, face, cash
 
 
@@ -46,12 +35,14 @@ def measure():
     market = Market()
     for year in range(2017, 2021):
         for month in (3, 6, 9, 12):
-            cohort = Cohort(market, last_business(year, month))
+            cohort = InceptionPortfolio(market, last_business(year, month))
             original, face, cash = minimum(cohort, cumulative_payments(cohort, 0))
             last_cost = original
             for advance in (0, 7, 14, 30):
                 flows = cumulative_payments(cohort, advance)
-                robust, hedge, reserve = minimum(cohort, flows)
+                robust, hedge, reserve = (
+                    (original, face, cash) if advance == 0 else minimum(cohort, flows)
+                )
                 if (
                     robust < last_cost - 1e-4
                     or min(reserve + flows @ hedge - np.cumsum(LIABILITIES)) < -1e-4

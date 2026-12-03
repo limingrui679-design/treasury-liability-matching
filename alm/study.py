@@ -11,7 +11,9 @@ SCENARIOS = ("historical", "zero_carry", "parallel_up", "twist", "wide_spread")
 FUNDING = (0.98, 1.0, 1.02)
 
 
-class Cohort:
+class InceptionPortfolio:
+    """Inputs available when the portfolio is purchased."""
+
     def __init__(self, market, day):
         self.market = market
         self.day = day
@@ -28,6 +30,11 @@ class Cohort:
         )
         p = [mark(par, day, b["dates"], b["amounts"]) for b in self.bonds]
         self.price, self.duration = np.array(p).T
+
+
+class Cohort(InceptionPortfolio):
+    def __init__(self, market, day):
+        super().__init__(market, day)
         self.cashflow = np.zeros((5, len(self.keys)))
         self.earned = np.zeros_like(self.cashflow)
         self.marks = {}
