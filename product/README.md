@@ -71,3 +71,11 @@ The full release is already in [public/](public/). To regenerate research data, 
 Use Python 3.11+, NumPy 2.1.3, SciPy 1.15.3 and pandas 2.2.3. Run `python3 -B build.py` to generate the curve payload and independent reference prices.
 
 Review any regenerated data and reference changes before running `npm run record`. Rerun both local checks before publishing the contents of `public/`. The checksum file identifies the release under test. Updating it does not publish a site.
+
+## How to compare runs
+
+Save a baseline in the relevant view, change one input and open **Compare**. Each saved column shows current minus saved for eligible measurements. Percentages use percentage points. A change in the comparison scope suppresses the arithmetic while retaining both observations. The exported JSON includes the reading guide, the relevant input changes and the signed differences.
+
+- **How much does one earlier payment cost?** Hold the issue date fixed. Advance one payment, then compare the funding premium and peak shortfall. Check the revised portfolio against every deadline.
+- **Which security fills the cash gap?** Keep the inception date fixed and inspect the same payment year before and after a change. Follow individual coupons and principal into cumulative cash.
+- **Why do separate costs differ from the joint cost?** Advance two payments together. Compare the shared premium with separate funding costs and check that the five allocated shares sum to the joint premium before rounding.

@@ -37,14 +37,14 @@ function timeline(q) {
     y = (x) => 191 - (146 * x) / max;
   return svg(
     650,
-    236,
+    264,
     '<path d="M12 191H640" stroke="#becac7"/>' +
       q.payments
         .map((p, i) => {
           const x = 28 + i * 126,
             total = p.principal + p.coupon + p.opening,
             a = p.principal + p.opening;
-          return `<g transform="translate(${x} 0)"><title>${p.date} · due ${usd(p.amount)} · cash ${usd(total)}</title><rect x="0" y="${y(a)}" width="90" height="${Math.max(0, 191 - y(a))}" fill="#154945"/><rect x="0" y="${y(total)}" width="90" height="${Math.max(0, y(a) - y(total))}" fill="#d3a355"/><path d="M-8 ${y(p.amount)}h106" stroke="#793b2e" stroke-width="2.5"/><text y="${y(total) - 12}" x="45" text-anchor="middle">${usd(p.amount / 1000, 0)}k</text><text x="45" y="218" text-anchor="middle">${p.date}</text></g>`;
+          return `<g transform="translate(${x} 0)"><title>${p.date} · due ${usd(p.amount)} · cash ${usd(total)}</title><rect x="0" y="${y(a)}" width="90" height="${Math.max(0, 191 - y(a))}" fill="#154945"/><rect x="0" y="${y(total)}" width="90" height="${Math.max(0, y(a) - y(total))}" fill="#d3a355"/><path d="M-8 ${y(p.amount)}h106" stroke="#793b2e" stroke-width="2.5"/><text y="${y(total) - 12}" x="45" text-anchor="middle">${usd(p.amount / 1000, 0)}k</text><text x="45" y="218" text-anchor="middle">${p.date.slice(0, 4)}</text><text x="45" y="246" text-anchor="middle">${new Date(p.date + "T00:00:00Z").toLocaleDateString("en-GB", { month: "short", day: "numeric", timeZone: "UTC" })}</text></g>`;
         })
         .join(""),
     "Five cash deadlines with fitted portfolio, coupons and principal",
