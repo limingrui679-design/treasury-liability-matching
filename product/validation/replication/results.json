@@ -1,0 +1,405 @@
+{
+  "title": "How much of the funding gap comes from the search?",
+  "answer": "At the largest early-payment gap, broader search recovered $47.84 of $84.67. Lot sizes and cash rounding explain the remaining $36.83. Local search cost more on all 16 early schedules.",
+  "metric": "Local cost above integer optimum (USD)",
+  "unit": "",
+  "digits": 2,
+  "rows": [
+    [
+      "2018-09-28",
+      47.8405,
+      "Gap $84.67 \u00b7 lot constraint $36.83"
+    ],
+    [
+      "2018-03-30",
+      53.1495,
+      "Gap $72.02 \u00b7 lot constraint $18.87"
+    ],
+    [
+      "2017-09-29",
+      32.9016,
+      "Gap $64.71 \u00b7 lot constraint $31.81"
+    ],
+    [
+      "2017-12-29",
+      35.9408,
+      "Gap $61.76 \u00b7 lot constraint $25.82"
+    ],
+    [
+      "2018-06-29",
+      24.0432,
+      "Gap $60.38 \u00b7 lot constraint $36.34"
+    ],
+    [
+      "2019-12-31",
+      32.0814,
+      "Gap $53.97 \u00b7 lot constraint $21.89"
+    ]
+  ],
+  "method": "Solve five payment constraints at each of 16 starts, on time and 30 days early, with $1,000 lots and a 2.5 bp markup. Compare the original local search to all eligible Treasury issues. Audit each basket against dated payments and require a solver gap below $0.001. The chart shows the six widest early gaps to the continuous bound.",
+  "boundary": "Issue terms and historical curves are observed. Prices use fitted curves with an assumed markup. These hypothetical funding costs assume zero carry and no ticket fees.",
+  "source": "US Treasury auction terms and Federal Reserve nominal curves",
+  "sourceUrl": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/",
+  "details": {
+    "schedules_checked": 32,
+    "quarters": [
+      {
+        "start": "2017-03-31",
+        "eligible": 212,
+        "original": {
+          "local": 946602.0537,
+          "continuous": 946537.6798,
+          "integer": 946575.1034,
+          "total_gap": 64.3739,
+          "search_loss": 26.9503,
+          "lot_premium": 37.4235
+        },
+        "early": {
+          "local": 948428.1101,
+          "continuous": 948383.2361,
+          "integer": 948405.7504,
+          "total_gap": 44.874,
+          "search_loss": 22.3597,
+          "lot_premium": 22.5143
+        },
+        "local_bp": 19.30752,
+        "optimal_bp": 19.35606
+      },
+      {
+        "start": "2017-06-30",
+        "eligible": 215,
+        "original": {
+          "local": 946673.466,
+          "continuous": 946629.3645,
+          "integer": 946649.3267,
+          "total_gap": 44.1015,
+          "search_loss": 24.1392,
+          "lot_premium": 19.9622
+        },
+        "early": {
+          "local": 948755.8973,
+          "continuous": 948721.4673,
+          "integer": 948741.2667,
+          "total_gap": 34.43,
+          "search_loss": 14.6306,
+          "lot_premium": 19.7994
+        },
+        "local_bp": 22.01586,
+        "optimal_bp": 22.11638
+      },
+      {
+        "start": "2017-09-29",
+        "eligible": 215,
+        "original": {
+          "local": 944730.4541,
+          "continuous": 944704.5402,
+          "integer": 944729.4562,
+          "total_gap": 25.9139,
+          "search_loss": 0.9979,
+          "lot_premium": 24.916
+        },
+        "early": {
+          "local": 946553.9324,
+          "continuous": 946489.2225,
+          "integer": 946521.0308,
+          "total_gap": 64.7099,
+          "search_loss": 32.9016,
+          "lot_premium": 31.8084
+        },
+        "local_bp": 19.31538,
+        "optimal_bp": 18.97744
+      },
+      {
+        "start": "2017-12-29",
+        "eligible": 214,
+        "original": {
+          "local": 935995.093,
+          "continuous": 935932.5146,
+          "integer": 935976.4017,
+          "total_gap": 62.5784,
+          "search_loss": 18.6913,
+          "lot_premium": 43.887
+        },
+        "early": {
+          "local": 937138.8613,
+          "continuous": 937077.1001,
+          "integer": 937102.9205,
+          "total_gap": 61.7613,
+          "search_loss": 35.9408,
+          "lot_premium": 25.8204
+        },
+        "local_bp": 12.23964,
+        "optimal_bp": 12.05505
+      },
+      {
+        "start": "2018-03-30",
+        "eligible": 213,
+        "original": {
+          "local": 923923.0524,
+          "continuous": 923876.5295,
+          "integer": 923892.0612,
+          "total_gap": 46.5229,
+          "search_loss": 30.9912,
+          "lot_premium": 15.5317
+        },
+        "early": {
+          "local": 926116.6097,
+          "continuous": 926044.5887,
+          "integer": 926063.4602,
+          "total_gap": 72.021,
+          "search_loss": 53.1495,
+          "lot_premium": 18.8715
+        },
+        "local_bp": 23.76499,
+        "optimal_bp": 23.52493
+      },
+      {
+        "start": "2018-06-29",
+        "eligible": 214,
+        "original": {
+          "local": 918203.1266,
+          "continuous": 918123.4525,
+          "integer": 918172.8786,
+          "total_gap": 79.6741,
+          "search_loss": 30.248,
+          "lot_premium": 49.4261
+        },
+        "early": {
+          "local": 920881.4763,
+          "continuous": 920821.0971,
+          "integer": 920857.433,
+          "total_gap": 60.3792,
+          "search_loss": 24.0432,
+          "lot_premium": 36.3359
+        },
+        "local_bp": 29.20035,
+        "optimal_bp": 29.26799
+      },
+      {
+        "start": "2018-09-28",
+        "eligible": 215,
+        "original": {
+          "local": 911643.5844,
+          "continuous": 911551.2199,
+          "integer": 911579.2734,
+          "total_gap": 92.3645,
+          "search_loss": 64.311,
+          "lot_premium": 28.0535
+        },
+        "early": {
+          "local": 913838.4274,
+          "continuous": 913753.7601,
+          "integer": 913790.5869,
+          "total_gap": 84.6673,
+          "search_loss": 47.8405,
+          "lot_premium": 36.8267
+        },
+        "local_bp": 24.1107,
+        "optimal_bp": 24.29163
+      },
+      {
+        "start": "2018-12-31",
+        "eligible": 214,
+        "original": {
+          "local": 923983.7946,
+          "continuous": 923924.7241,
+          "integer": 923955.0366,
+          "total_gap": 59.0706,
+          "search_loss": 28.758,
+          "lot_premium": 30.3125
+        },
+        "early": {
+          "local": 925262.2592,
+          "continuous": 925212.486,
+          "integer": 925240.4406,
+          "total_gap": 49.7732,
+          "search_loss": 21.8186,
+          "lot_premium": 27.9546
+        },
+        "local_bp": 13.86366,
+        "optimal_bp": 13.93891
+      },
+      {
+        "start": "2019-03-29",
+        "eligible": 216,
+        "original": {
+          "local": 930621.3288,
+          "continuous": 930563.1228,
+          "integer": 930592.0118,
+          "total_gap": 58.2059,
+          "search_loss": 29.317,
+          "lot_premium": 28.8889
+        },
+        "early": {
+          "local": 932171.7777,
+          "continuous": 932128.4372,
+          "integer": 932149.0936,
+          "total_gap": 43.3405,
+          "search_loss": 22.6841,
+          "lot_premium": 20.6564
+        },
+        "local_bp": 16.68141,
+        "optimal_bp": 16.75278
+      },
+      {
+        "start": "2019-06-28",
+        "eligible": 212,
+        "original": {
+          "local": 945275.6718,
+          "continuous": 945216.8721,
+          "integer": 945243.5637,
+          "total_gap": 58.7997,
+          "search_loss": 32.1081,
+          "lot_premium": 26.6917
+        },
+        "early": {
+          "local": 946680.6014,
+          "continuous": 946641.1311,
+          "integer": 946667.316,
+          "total_gap": 39.4703,
+          "search_loss": 13.2854,
+          "lot_premium": 26.1849
+        },
+        "local_bp": 14.87843,
+        "optimal_bp": 15.07777
+      },
+      {
+        "start": "2019-09-30",
+        "eligible": 215,
+        "original": {
+          "local": 950130.0312,
+          "continuous": 950079.9612,
+          "integer": 950096.9664,
+          "total_gap": 50.0701,
+          "search_loss": 33.0649,
+          "lot_premium": 17.0052
+        },
+        "early": {
+          "local": 951439.8277,
+          "continuous": 951389.3819,
+          "integer": 951404.9468,
+          "total_gap": 50.4457,
+          "search_loss": 34.8808,
+          "lot_premium": 15.5649
+        },
+        "local_bp": 13.79564,
+        "optimal_bp": 13.77652
+      },
+      {
+        "start": "2019-12-31",
+        "eligible": 211,
+        "original": {
+          "local": 948432.861,
+          "continuous": 948394.4236,
+          "integer": 948417.1045,
+          "total_gap": 38.4374,
+          "search_loss": 15.7565,
+          "lot_premium": 22.6809
+        },
+        "early": {
+          "local": 949554.2487,
+          "continuous": 949500.2782,
+          "integer": 949522.1673,
+          "total_gap": 53.9705,
+          "search_loss": 32.0814,
+          "lot_premium": 21.8891
+        },
+        "local_bp": 11.83814,
+        "optimal_bp": 11.6658
+      },
+      {
+        "start": "2020-03-31",
+        "eligible": 212,
+        "original": {
+          "local": 988065.6532,
+          "continuous": 988054.6611,
+          "integer": 988058.6042,
+          "total_gap": 10.9921,
+          "search_loss": 7.049,
+          "lot_premium": 3.9431
+        },
+        "early": {
+          "local": 988478.7161,
+          "continuous": 988467.7185,
+          "integer": 988473.711,
+          "total_gap": 10.9976,
+          "search_loss": 5.0051,
+          "lot_premium": 5.9925
+        },
+        "local_bp": 4.18216,
+        "optimal_bp": 4.20286
+      },
+      {
+        "start": "2020-06-30",
+        "eligible": 215,
+        "original": {
+          "local": 992169.8142,
+          "continuous": 992165.6214,
+          "integer": 992167.7035,
+          "total_gap": 4.1928,
+          "search_loss": 2.1107,
+          "lot_premium": 2.0821
+        },
+        "early": {
+          "local": 992567.7281,
+          "continuous": 992558.4104,
+          "integer": 992563.3947,
+          "total_gap": 9.3177,
+          "search_loss": 4.3334,
+          "lot_premium": 4.9843
+        },
+        "local_bp": 4.01192,
+        "optimal_bp": 3.98951
+      },
+      {
+        "start": "2020-09-30",
+        "eligible": 215,
+        "original": {
+          "local": 992927.478,
+          "continuous": 992921.072,
+          "integer": 992923.7126,
+          "total_gap": 6.406,
+          "search_loss": 3.7654,
+          "lot_premium": 2.6407
+        },
+        "early": {
+          "local": 993368.7424,
+          "continuous": 993358.4969,
+          "integer": 993361.6292,
+          "total_gap": 10.2455,
+          "search_loss": 7.1132,
+          "lot_premium": 3.1323
+        },
+        "local_bp": 4.44543,
+        "optimal_bp": 4.4117
+      },
+      {
+        "start": "2020-12-31",
+        "eligible": 213,
+        "original": {
+          "local": 991421.2914,
+          "continuous": 991418.1135,
+          "integer": 991421.2914,
+          "total_gap": 3.1779,
+          "search_loss": 0.0,
+          "lot_premium": 3.1779
+        },
+        "early": {
+          "local": 991878.9552,
+          "continuous": 991868.2192,
+          "integer": 991873.748,
+          "total_gap": 10.736,
+          "search_loss": 5.2072,
+          "lot_premium": 5.5288
+        },
+        "local_bp": 4.61785,
+        "optimal_bp": 4.56531
+      }
+    ],
+    "median_premium_bp": {
+      "local_bp": 14.371045,
+      "optimal_bp": 14.50834
+    },
+    "median_early_search_loss_usd": 22.5219
+  }
+}

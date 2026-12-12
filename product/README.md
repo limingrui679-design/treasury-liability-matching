@@ -85,3 +85,13 @@ Save a baseline in the relevant view, change one input and open **Compare**. Eac
 Advancing five payments by 30 days changes the funding need. With $1,000 lots, the integer allocation beats rounding down and adding cash on 15 of 16 start dates. The median saving is $53.18.
 
 [Open the comparison](https://treasury-matching.limingrui2.chatgpt.site/?study=base-quote) · [Data and method](validation/README.md) · [Recomputed results](validation/results.json)
+
+## How much of the funding gap comes from the search?
+
+At the largest early-payment gap, broader search recovered $47.84 of $84.67. Lot sizes and cash rounding explain the remaining $36.83. Local search cost more on all 16 early schedules.
+
+Solve five payment constraints at each of 16 starts, on time and 30 days early, with $1,000 lots and a 2.5 bp markup. Compare the original local search to all eligible Treasury issues. Audit each basket against dated payments and require a solver gap below $0.001. The first view shows the six widest early gaps to the continuous bound.
+
+Issue terms and historical curves are observed. Prices use fitted curves with an assumed markup. These hypothetical funding costs assume zero carry and no ticket fees.
+
+[Compare the results](https://treasury-matching.limingrui2.chatgpt.site/?replica=0.0) · [Reproduce the check](validation/replication/README.md) · [Aggregate results](validation/replication/results.json)

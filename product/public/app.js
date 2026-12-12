@@ -146,7 +146,19 @@ function allocation(s, q) {
  }
  ${b("Change payment dates", "_tab", "calendar")}</section></div>`;
 }
+// Validate the complete public scenario before restoring a link.
+function canRestore(s, int, object) {
+  return (
+    starts.includes(s.start) &&
+    Array.isArray(s.shifts) &&
+    s.shifts.length === 5 &&
+    s.shifts.every((x) => advances.includes(x)) &&
+    int(s.year, 1, 5) &&
+    ["new", "old"].includes(s.leg)
+  );
+}
 start({
+  canRestore,
   brand: "Treasury Matching",
   icon: svg(
     34,
