@@ -1,5 +1,18 @@
 # Treasury Liability Matching
 
+**[Live Demo · Funding calendar](https://treasury-matching.limingrui2.chatgpt.site/#calendar)**  ·  [Source](product/public/)  ·  [Architecture & walkthrough](product/README.md)  ·  [Test runs](https://github.com/limingrui679-design/treasury-liability-matching/actions/workflows/product.yml)
+
+Move payments earlier, inspect the bonds needed to cover each date and divide the incremental cost across payments.
+
+<details>
+<summary>Preview on desktop and mobile</summary>
+
+[![Treasury Liability Matching · Funding calendar on desktop](product/screens/desktop.png)](https://treasury-matching.limingrui2.chatgpt.site/#calendar)
+
+[Mobile view](product/screens/mobile.png) · [Reproduce these results](product/README.md#verification)
+
+</details>
+
 Price the cash required for a client’s five annual payments. The study builds real Treasury coupon schedules at 16 historical inception dates, then compares dedication, ladder and duration strategies against the same modelled liability.
 
 [Price a payment schedule](https://limingrui679-design.github.io/treasury-liability-matching/) · [Investment committee brief](COMMITTEE.md) · [Funding strategy comparison](https://limingrui679-design.github.io/treasury-liability-matching/previous/)

@@ -1,0 +1,13 @@
+{
+  "commit": "acb46a23abdd2cbb713f244334348dd9f317ad0f",
+  "sha256": {
+    "curves": "ca25b34b55c3ba4d14bdb981fc38a401407acaffdbcba10b57f27ac78d409631",
+    "terms": "3b7273eb7ee879e07398f59d026821efdf6056850776102348916c66d5af59ee"
+  },
+  "uniqueSecurities": 399,
+  "repository": "https://github.com/limingrui679-design/treasury-liability-matching/tree/acb46a23abdd2cbb713f244334348dd9f317ad0f",
+  "auctions": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/",
+  "curves": "https://www.federalreserve.gov/data/nominal-yield-curve.htm",
+  "spreadBp": 2.5,
+  "note": "Historical Treasury issue terms, fitted Federal Reserve yield curves and modeled semiannual receipts. Fractional long-only holdings, zero cash carry, no forced sales. Simulated liabilities and modeled prices."
+}

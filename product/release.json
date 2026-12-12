@@ -1,0 +1,27 @@
+{
+  "key": "treasury",
+  "live": "https://treasury-matching.limingrui2.chatgpt.site",
+  "repos": [
+    {
+      "name": "limingrui679-design/treasury-liability-matching",
+      "revision": "acb46a23abdd2cbb713f244334348dd9f317ad0f"
+    }
+  ],
+  "tabs": {
+    "calendar": 0,
+    "holdings": 0,
+    "allocate": 0
+  },
+  "assets": {
+    "app.js": "95b9fe30dccf04c739e23e19d38e718d98d14d25ae631bfd0c063e7964b6be32",
+    "config.js": "f6b21c2e6ddd0692761a126b4b55a0da725b466962940cc15f4aa9f6f35650fe",
+    "core.css": "828c333e2d488e6dc002e2f7f62d603e36646b8ff7a7b774b892c723f8307bda",
+    "index.html": "147000a9a8df9b4f577572f8ce2e18bff0df69a5af59e6e458763c850016892f",
+    "studio.js": "215c905eac80c985f674fdce78776cb5224d0b8bacee5c7ba13a276ede365f2c",
+    "style.css": "e56cc97ce809a5c658a0e1035b1ec3f3769593433051af66293d078539db6687",
+    "treasury-data.js": "6e44c5e00631c4d12252b67a77331fe334e5ad5921dce9b93cee3761bbb4c605",
+    "treasury-license.txt": "c6fd57ee2160cb67ce3760bff2dee05818588584c757140fe28f9edd6e008030",
+    "treasury-source.json": "4938a2464d4833632f382d67eaa89755758d8d23bc25a3300a0bf7065968fc9b",
+    "treasury.js": "d5b3b54e39188550cfac45d92e13fc5c78d39d72c0fdacd7c451680376829caf"
+  }
+}
