@@ -18,3 +18,9 @@ jobs:
           python -m comparisons.payment_dates > "$RUNNER_TEMP/comparison.csv"
           diff -u comparisons/payment-dates.csv "$RUNNER_TEMP/comparison.csv"
       - run: python -m unittest discover -s tests
+      - name: Verify the separate and joint liability costs
+        run: |
+          python -m unittest discover -s tests -p 'test_single_deadlines.py'
+          python -m comparisons.separate_dates > "$RUNNER_TEMP/separate-dates.csv"
+          diff -u comparisons/separate-dates.csv "$RUNNER_TEMP/separate-dates.csv"
+          cmp comparisons/separate-dates.csv showcase/separate-dates.csv
