@@ -12,7 +12,8 @@
       What does an earlier payment cost? · Treasury Liability Matching
     </title>
     <link rel="stylesheet" href="style.css" />
-  </head>
+  <link rel="stylesheet" href="decision-audit.css" />
+</head>
   <body>
     <header>
       <strong>Treasury Liability Matching</strong
@@ -27,7 +28,9 @@
         Price a five-year payment schedule with real Treasury cash flows. Move
         one deadline at a time, then fund the whole schedule together.
       </p>
-      <section class="board">
+      <nav class="audit-jump" aria-label="Choose a question"><a href="#existing-comparison">Compare the scenarios</a><a href="#decision-audit">Allocate the joint premium ↓</a></nav>
+<div id="existing-comparison"></div>
+<section class="board">
         <div class="controls">
           <label
             >Inception date<select data-field="inception">
@@ -88,7 +91,21 @@
           ><a href="previous/">Funding strategy comparison</a>
         </div>
       </section>
-    </main>
+    <section id="decision-audit" aria-labelledby="audit-title">
+      <h2 id="audit-title">Which payment should bear the joint funding premium?</h2>
+      <p>Reprice all 32 combinations of five earlier deadlines on the same inception curve and Treasury coupon schedules. Each payment&#x27;s Shapley allocation averages its marginal cost over every order of adding the deadlines. The five allocations reconcile to the jointly optimized premium.</p>
+      <div class="audit-filters"><label>Inception date<select data-audit-filter></select></label><label>Deadline advance<select data-audit-filter></select></label><label>Liability<select data-audit-filter></select></label></div>
+      <h3 data-audit-live aria-live="polite">2018-09-28 / 30 days / year 3</h3>
+      <p data-audit-interpretation></p>
+      <div class="audit-detail"><div><p>basis points of initial liability present value</p><div data-audit-chart></div></div><dl></dl></div>
+      <nav class="audit-links" aria-label="Evidence for this comparison">
+        <a href="decision-audit.csv">All 240 results (CSV)</a>
+        <a href="https://github.com/limingrui679-design/treasury-liability-matching/blob/main/data/issues.csv">Treasury issue ledger</a>
+        <a href="https://github.com/limingrui679-design/treasury-liability-matching/blob/main/comparisons/payment_contributions.py">Reproduce the calculation</a>
+      </nav>
+      <script type="application/json">{"default": "2018-09-28 / 30 days / year 3", "bars": ["standalone_bp|Priced on its own", "attributed_bp|Share of joint premium"], "record": ["joint_bp|Cost of all five changes (bp)", "least_marginal_bp|Lowest incremental cost (bp)", "greatest_marginal_bp|Highest incremental cost (bp)"]}</script>
+    </section>
+</main>
     <footer>
       <a
         href="https://github.com/limingrui679-design/treasury-liability-matching"
@@ -99,5 +116,6 @@
       >
     </footer>
     <script src="explorer.js" defer></script>
-  </body>
+  <script src="decision-audit.js" defer></script>
+</body>
 </html>

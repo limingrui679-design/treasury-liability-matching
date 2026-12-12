@@ -14,6 +14,10 @@ Across the 16 starts, the joint 30-day premium had a median of 14.52 bp. A separ
 
 [48 single-versus-joint comparisons](comparisons/separate-dates.csv) · [Optimisation method](comparisons/separate_dates.py) · [Sources and valuation](data/README.md) · [Cash-flow ledger](results)
 
+## Which payment should bear the joint funding premium?
+
+At the September 2018 inception, advancing all five deadlines by 30 days cost 24.19526 basis points. Pricing the third deadline alone gave 6.53391 bp. Averaging its incremental cost over every order of moving the five deadlines allocated 6.05096 bp to it, with contributions ranging from 5.53212 to 6.58663 bp. [Inspect the comparison](https://limingrui679-design.github.io/treasury-liability-matching/#decision-audit) · [Reproduce](comparisons/payment_contributions.py)
+
 ## Reproduce
 
 ```sh

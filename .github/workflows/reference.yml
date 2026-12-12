@@ -24,3 +24,7 @@ jobs:
           python -m comparisons.separate_dates > "$RUNNER_TEMP/separate-dates.csv"
           diff -u comparisons/separate-dates.csv "$RUNNER_TEMP/separate-dates.csv"
           cmp comparisons/separate-dates.csv showcase/separate-dates.csv
+      - name: Rebuild the public decision comparison
+        run: |
+          python -m comparisons.payment_contributions > "$RUNNER_TEMP/decision-audit.csv"
+          diff -u showcase/decision-audit.csv "$RUNNER_TEMP/decision-audit.csv"
