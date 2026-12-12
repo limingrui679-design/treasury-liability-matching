@@ -1,0 +1,775 @@
+{
+  "starts": 16,
+  "advance_days": 30,
+  "quotes": {
+    "base": [
+      2.5,
+      0
+    ],
+    "medium": [
+      10,
+      15
+    ],
+    "wide": [
+      25,
+      25
+    ]
+  },
+  "source_sha256": {
+    "cash": "ea47060b1afdf6954b7b7dd66dde5eac8ef24e5efc18618d7c3ad3084bd8d328",
+    "curves": "ca25b34b55c3ba4d14bdb981fc38a401407acaffdbcba10b57f27ac78d409631",
+    "terms": "3b7273eb7ee879e07398f59d026821efdf6056850776102348916c66d5af59ee"
+  },
+  "summary": [
+    {
+      "lot_usd": 100,
+      "quote": "base",
+      "median_advance_bp": 14.5336,
+      "median_gap_usd": 4.16,
+      "max_gap_usd": 7.28,
+      "median_saving_usd": 8.21,
+      "improvements": 16,
+      "stable_inceptions": 12,
+      "max_base_regret_usd": 268.17,
+      "max_compromise_regret_usd": 267.96
+    },
+    {
+      "lot_usd": 100,
+      "quote": "medium",
+      "median_advance_bp": 14.5446,
+      "median_gap_usd": 79.11,
+      "max_gap_usd": 82.27,
+      "median_saving_usd": 8.06,
+      "improvements": 16,
+      "stable_inceptions": 12,
+      "max_base_regret_usd": 268.17,
+      "max_compromise_regret_usd": 267.96
+    },
+    {
+      "lot_usd": 100,
+      "quote": "wide",
+      "median_advance_bp": 14.5665,
+      "median_gap_usd": 129.01,
+      "max_gap_usd": 132.24,
+      "median_saving_usd": 7.76,
+      "improvements": 15,
+      "stable_inceptions": 12,
+      "max_base_regret_usd": 268.17,
+      "max_compromise_regret_usd": 267.96
+    },
+    {
+      "lot_usd": 1000,
+      "quote": "base",
+      "median_advance_bp": 14.371,
+      "median_gap_usd": 47.32,
+      "max_gap_usd": 84.67,
+      "median_saving_usd": 53.18,
+      "improvements": 15,
+      "stable_inceptions": 12,
+      "max_base_regret_usd": 268.77,
+      "max_compromise_regret_usd": 265.61
+    },
+    {
+      "lot_usd": 1000,
+      "quote": "medium",
+      "median_advance_bp": 14.3812,
+      "median_gap_usd": 122.02,
+      "max_gap_usd": 159.27,
+      "median_saving_usd": 52.05,
+      "improvements": 15,
+      "stable_inceptions": 12,
+      "max_base_regret_usd": 268.77,
+      "max_compromise_regret_usd": 265.61
+    },
+    {
+      "lot_usd": 1000,
+      "quote": "wide",
+      "median_advance_bp": 14.4015,
+      "median_gap_usd": 171.42,
+      "max_gap_usd": 208.47,
+      "median_saving_usd": 49.79,
+      "improvements": 15,
+      "stable_inceptions": 12,
+      "max_base_regret_usd": 268.77,
+      "max_compromise_regret_usd": 265.61
+    },
+    {
+      "lot_usd": 10000,
+      "quote": "base",
+      "median_advance_bp": 15.0298,
+      "median_gap_usd": 396.2,
+      "max_gap_usd": 705.74,
+      "median_saving_usd": 548.73,
+      "improvements": 16,
+      "stable_inceptions": 12,
+      "max_base_regret_usd": 266.59,
+      "max_compromise_regret_usd": 245.66
+    },
+    {
+      "lot_usd": 10000,
+      "quote": "medium",
+      "median_advance_bp": 15.0004,
+      "median_gap_usd": 466.31,
+      "max_gap_usd": 777.21,
+      "median_saving_usd": 537.53,
+      "improvements": 16,
+      "stable_inceptions": 12,
+      "max_base_regret_usd": 266.59,
+      "max_compromise_regret_usd": 245.66
+    },
+    {
+      "lot_usd": 10000,
+      "quote": "wide",
+      "median_advance_bp": 14.9946,
+      "median_gap_usd": 506.53,
+      "max_gap_usd": 820.16,
+      "median_saving_usd": 515.12,
+      "improvements": 15,
+      "stable_inceptions": 12,
+      "max_base_regret_usd": 266.59,
+      "max_compromise_regret_usd": 245.66
+    }
+  ],
+  "lot_1000": [
+    {
+      "inception": "2017-03-31",
+      "advance_bp": [
+        19.3075,
+        19.3215,
+        19.3493
+      ],
+      "cost_usd": [
+        948428.11,
+        949214.03,
+        950685.88
+      ],
+      "bound_gap_usd": [
+        44.87,
+        119.69,
+        169.31
+      ],
+      "cash_repair_saving_usd": [
+        43.3,
+        42.55,
+        41.05
+      ],
+      "base_stays_best": true,
+      "base_regret_usd": 0.0,
+      "compromise_regret_usd": 0.0,
+      "compromise_cash_usd": 293.75,
+      "compromise_face_usd": {
+        "912828J43": 255000,
+        "912828P53": 172000,
+        "912828P87": 170000,
+        "912828UR9": 108000,
+        "912828W22": 251000
+      },
+      "compromise_cost_usd": [
+        948428.11,
+        949214.03,
+        950685.88
+      ],
+      "candidates": 1025
+    },
+    {
+      "inception": "2017-06-30",
+      "advance_bp": [
+        22.0159,
+        22.034,
+        22.0704
+      ],
+      "cost_usd": [
+        948755.9,
+        949541.87,
+        951013.83
+      ],
+      "bound_gap_usd": [
+        34.43,
+        109.04,
+        158.27
+      ],
+      "cash_repair_saving_usd": [
+        44.33,
+        43.58,
+        42.08
+      ],
+      "base_stays_best": true,
+      "base_regret_usd": 0.0,
+      "compromise_regret_usd": 0.0,
+      "compromise_cash_usd": 550.0,
+      "compromise_face_usd": {
+        "912828QN3": 170000,
+        "912828R44": 165000,
+        "912828X96": 247000,
+        "912828XA3": 106000,
+        "912828XR6": 253000
+      },
+      "compromise_cost_usd": [
+        948755.9,
+        949541.87,
+        951013.83
+      ],
+      "candidates": 1025
+    },
+    {
+      "inception": "2017-09-29",
+      "advance_bp": [
+        19.3154,
+        19.3285,
+        19.3548
+      ],
+      "cost_usd": [
+        946553.93,
+        947338.19,
+        948806.71
+      ],
+      "bound_gap_usd": [
+        64.71,
+        139.28,
+        188.42
+      ],
+      "cash_repair_saving_usd": [
+        127.72,
+        125.5,
+        121.05
+      ],
+      "base_stays_best": true,
+      "base_regret_usd": 0.0,
+      "compromise_regret_usd": 0.0,
+      "compromise_cash_usd": 638.75,
+      "compromise_face_usd": {
+        "9128282B5": 169000,
+        "9128282F6": 174000,
+        "9128282S8": 255000,
+        "912828K82": 113000,
+        "912828L32": 246000
+      },
+      "compromise_cost_usd": [
+        946553.93,
+        947338.19,
+        948806.71
+      ],
+      "candidates": 1025
+    },
+    {
+      "inception": "2017-12-29",
+      "advance_bp": [
+        12.2396,
+        12.2534,
+        12.281
+      ],
+      "cost_usd": [
+        937138.86,
+        937916.35,
+        939371.33
+      ],
+      "bound_gap_usd": [
+        61.76,
+        136.62,
+        186.33
+      ],
+      "cash_repair_saving_usd": [
+        174.17,
+        171.94,
+        167.5
+      ],
+      "base_stays_best": true,
+      "base_regret_usd": 0.0,
+      "compromise_regret_usd": 0.0,
+      "compromise_cash_usd": 252.5,
+      "compromise_face_usd": {
+        "912828M80": 254000,
+        "912828M98": 242000,
+        "912828U32": 173000,
+        "912828U40": 105000,
+        "912828U65": 172000
+      },
+      "compromise_cost_usd": [
+        937138.86,
+        937916.35,
+        939371.33
+      ],
+      "candidates": 1025
+    },
+    {
+      "inception": "2018-03-30",
+      "advance_bp": [
+        23.765,
+        23.7806,
+        23.8119
+      ],
+      "cost_usd": [
+        926116.61,
+        926885.3,
+        928322.69
+      ],
+      "bound_gap_usd": [
+        72.02,
+        146.35,
+        195.02
+      ],
+      "cash_repair_saving_usd": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_stays_best": true,
+      "base_regret_usd": 0.0,
+      "compromise_regret_usd": 0.0,
+      "compromise_cash_usd": 961.25,
+      "compromise_face_usd": {
+        "912828J43": 173000,
+        "912828P53": 112000,
+        "912828P79": 256000,
+        "912828P87": 245000,
+        "912828W22": 168000
+      },
+      "compromise_cost_usd": [
+        926116.61,
+        926885.3,
+        928322.69
+      ],
+      "candidates": 1025
+    },
+    {
+      "inception": "2018-06-29",
+      "advance_bp": [
+        29.2003,
+        29.226,
+        29.2774
+      ],
+      "cost_usd": [
+        920881.48,
+        921646.85,
+        923077.6
+      ],
+      "bound_gap_usd": [
+        60.38,
+        135.31,
+        185.17
+      ],
+      "cash_repair_saving_usd": [
+        169.38,
+        167.17,
+        162.76
+      ],
+      "base_stays_best": true,
+      "base_regret_usd": 0.0,
+      "compromise_regret_usd": 0.0,
+      "compromise_cash_usd": 152.5,
+      "compromise_face_usd": {
+        "9128284P2": 246000,
+        "912828R44": 107000,
+        "912828R69": 255000,
+        "912828X96": 164000,
+        "912828XR6": 170000
+      },
+      "compromise_cost_usd": [
+        920881.48,
+        921646.85,
+        923077.6
+      ],
+      "candidates": 1025
+    },
+    {
+      "inception": "2018-09-28",
+      "advance_bp": [
+        24.1107,
+        24.1284,
+        24.1638
+      ],
+      "cost_usd": [
+        913838.43,
+        914598.17,
+        916017.66
+      ],
+      "bound_gap_usd": [
+        84.67,
+        159.27,
+        208.47
+      ],
+      "cash_repair_saving_usd": [
+        186.43,
+        184.25,
+        179.88
+      ],
+      "base_stays_best": true,
+      "base_regret_usd": 0.0,
+      "compromise_regret_usd": 0.0,
+      "compromise_cash_usd": 617.5,
+      "compromise_face_usd": {
+        "9128282B5": 109000,
+        "9128282F6": 248000,
+        "9128282S8": 171000,
+        "912828L32": 162000,
+        "912828VS6": 253000
+      },
+      "compromise_cost_usd": [
+        913838.43,
+        914598.17,
+        916017.66
+      ],
+      "candidates": 1025
+    },
+    {
+      "inception": "2018-12-31",
+      "advance_bp": [
+        13.8637,
+        13.871,
+        13.8858
+      ],
+      "cost_usd": [
+        925262.26,
+        926030.58,
+        927467.22
+      ],
+      "bound_gap_usd": [
+        49.77,
+        124.36,
+        173.52
+      ],
+      "cash_repair_saving_usd": [
+        93.48,
+        92.0,
+        89.05
+      ],
+      "base_stays_best": true,
+      "base_regret_usd": 0.0,
+      "compromise_regret_usd": 0.0,
+      "compromise_cash_usd": 605.0,
+      "compromise_face_usd": {
+        "912828M80": 169000,
+        "912828M98": 157000,
+        "912828U32": 107000,
+        "912828U65": 246000,
+        "912828WE6": 253000
+      },
+      "compromise_cost_usd": [
+        925262.26,
+        926030.58,
+        927467.22
+      ],
+      "candidates": 1025
+    },
+    {
+      "inception": "2019-03-29",
+      "advance_bp": [
+        16.6814,
+        16.6968,
+        16.7276
+      ],
+      "cost_usd": [
+        932171.78,
+        932945.72,
+        934393.61
+      ],
+      "bound_gap_usd": [
+        43.34,
+        118.36,
+        168.41
+      ],
+      "cash_repair_saving_usd": [
+        21.05,
+        20.31,
+        18.82
+      ],
+      "base_stays_best": true,
+      "base_regret_usd": 0.0,
+      "compromise_regret_usd": 0.0,
+      "compromise_cash_usd": 12.5,
+      "compromise_face_usd": {
+        "912828B66": 253000,
+        "912828J43": 246000,
+        "912828P79": 170000,
+        "912828P87": 160000,
+        "912828W22": 108000
+      },
+      "compromise_cost_usd": [
+        932171.78,
+        932945.72,
+        934393.61
+      ],
+      "candidates": 1025
+    },
+    {
+      "inception": "2019-06-28",
+      "advance_bp": [
+        14.8784,
+        14.8914,
+        14.9173
+      ],
+      "cost_usd": [
+        946680.6,
+        947465.15,
+        948934.23
+      ],
+      "bound_gap_usd": [
+        39.47,
+        114.21,
+        163.69
+      ],
+      "cash_repair_saving_usd": [
+        101.48,
+        99.97,
+        96.95
+      ],
+      "base_stays_best": true,
+      "base_regret_usd": 0.0,
+      "compromise_regret_usd": 0.0,
+      "compromise_cash_usd": 385.0,
+      "compromise_face_usd": {
+        "9128284P2": 163000,
+        "912828R69": 171000,
+        "912828WJ5": 253000,
+        "912828X96": 104000,
+        "912828XR6": 243000
+      },
+      "compromise_cost_usd": [
+        946680.6,
+        947465.15,
+        948934.23
+      ],
+      "candidates": 1025
+    },
+    {
+      "inception": "2019-09-30",
+      "advance_bp": [
+        13.7956,
+        13.7991,
+        13.8061
+      ],
+      "cost_usd": [
+        951439.83,
+        952227.58,
+        953703.07
+      ],
+      "bound_gap_usd": [
+        50.45,
+        124.83,
+        173.6
+      ],
+      "cash_repair_saving_usd": [
+        140.0,
+        137.73,
+        133.18
+      ],
+      "base_stays_best": true,
+      "base_regret_usd": 0.0,
+      "compromise_regret_usd": 0.0,
+      "compromise_cash_usd": 871.25,
+      "compromise_face_usd": {
+        "9128282F6": 164000,
+        "9128282S8": 246000,
+        "912828D56": 253000,
+        "912828L32": 102000,
+        "912828VS6": 170000
+      },
+      "compromise_cost_usd": [
+        951439.83,
+        952227.58,
+        953703.07
+      ],
+      "candidates": 1025
+    },
+    {
+      "inception": "2019-12-31",
+      "advance_bp": [
+        11.8381,
+        11.8476,
+        11.8665
+      ],
+      "cost_usd": [
+        949554.25,
+        950340.76,
+        951813.79
+      ],
+      "bound_gap_usd": [
+        53.97,
+        128.54,
+        177.67
+      ],
+      "cash_repair_saving_usd": [
+        62.03,
+        60.52,
+        57.5
+      ],
+      "base_stays_best": true,
+      "base_regret_usd": 0.0,
+      "compromise_regret_usd": 0.0,
+      "compromise_cash_usd": 633.75,
+      "compromise_face_usd": {
+        "912828G38": 254000,
+        "912828M80": 245000,
+        "912828M98": 101000,
+        "912828WE6": 169000,
+        "912828YT1": 162000
+      },
+      "compromise_cost_usd": [
+        949554.25,
+        950340.76,
+        951813.79
+      ],
+      "candidates": 1025
+    },
+    {
+      "inception": "2020-03-31",
+      "advance_bp": [
+        4.1822,
+        4.188,
+        3.7799
+      ],
+      "cost_usd": [
+        988478.72,
+        989294.6,
+        990784.92
+      ],
+      "bound_gap_usd": [
+        11.0,
+        85.72,
+        110.09
+      ],
+      "cash_repair_saving_usd": [
+        26.21,
+        23.86,
+        19.31
+      ],
+      "base_stays_best": false,
+      "base_regret_usd": 41.45,
+      "compromise_regret_usd": 41.14,
+      "compromise_cash_usd": 2406.25,
+      "compromise_face_usd": {
+        "912828B66": 174000,
+        "912828P79": 249000,
+        "912828P87": 104000,
+        "912828ZA1": 166000,
+        "912828ZC7": 255000
+      },
+      "compromise_cost_usd": [
+        988482.95,
+        989297.32,
+        990826.06
+      ],
+      "candidates": 1281
+    },
+    {
+      "inception": "2020-06-30",
+      "advance_bp": [
+        4.0119,
+        4.0134,
+        3.8819
+      ],
+      "cost_usd": [
+        992567.73,
+        993386.36,
+        994803.68
+      ],
+      "bound_gap_usd": [
+        9.32,
+        83.72,
+        107.94
+      ],
+      "cash_repair_saving_usd": [
+        5.34,
+        4.55,
+        2.99
+      ],
+      "base_stays_best": false,
+      "base_regret_usd": 119.95,
+      "compromise_regret_usd": 119.05,
+      "compromise_cash_usd": 1831.25,
+      "compromise_face_usd": {
+        "9128284P2": 104000,
+        "912828R69": 247000,
+        "912828WJ5": 170000,
+        "912828XB1": 254000,
+        "912828ZR4": 164000
+      },
+      "compromise_cost_usd": [
+        992569.13,
+        993387.0,
+        994922.73
+      ],
+      "candidates": 1281
+    },
+    {
+      "inception": "2020-09-30",
+      "advance_bp": [
+        4.4454,
+        4.4472,
+        4.137
+      ],
+      "cost_usd": [
+        993368.74,
+        994188.01,
+        995536.08
+      ],
+      "bound_gap_usd": [
+        10.25,
+        84.68,
+        83.67
+      ],
+      "cash_repair_saving_usd": [
+        12.8,
+        11.24,
+        8.11
+      ],
+      "base_stays_best": false,
+      "base_regret_usd": 190.46,
+      "compromise_regret_usd": 189.19,
+      "compromise_cash_usd": 2776.25,
+      "compromise_face_usd": {
+        "9128282F6": 108000,
+        "912828D56": 171000,
+        "912828K74": 254000,
+        "91282CAF8": 251000,
+        "91282CAG6": 169000
+      },
+      "compromise_cost_usd": [
+        993371.99,
+        994189.75,
+        995725.27
+      ],
+      "candidates": 1089
+    },
+    {
+      "inception": "2020-12-31",
+      "advance_bp": [
+        4.6178,
+        4.6219,
+        4.5298
+      ],
+      "cost_usd": [
+        991878.96,
+        992697.4,
+        993965.52
+      ],
+      "bound_gap_usd": [
+        10.74,
+        85.47,
+        84.37
+      ],
+      "cash_repair_saving_usd": [
+        5.44,
+        3.93,
+        2.31
+      ],
+      "base_stays_best": false,
+      "base_regret_usd": 268.77,
+      "compromise_regret_usd": 265.61,
+      "compromise_cash_usd": 3402.5,
+      "compromise_face_usd": {
+        "912828G38": 175000,
+        "912828YT1": 111000,
+        "91282CAW1": 255000,
+        "91282CAX9": 173000,
+        "91282CAZ4": 258000
+      },
+      "compromise_cost_usd": [
+        991882.61,
+        992698.78,
+        994231.13
+      ],
+      "candidates": 1089
+    }
+  ]
+}

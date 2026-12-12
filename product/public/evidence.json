@@ -1,0 +1,186 @@
+{
+  "name": "Treasury Matching",
+  "key": "treasury",
+  "ink": "#154a4c",
+  "pale": "#e3eeec",
+  "bg": "#142f31",
+  "accent": "#ecd69c",
+  "headline": "What does rounding cost?",
+  "context": "16 start dates  /  five payments",
+  "cap": "Median saving over rounding down",
+  "nav": "Trading costs",
+  "repo": "https://github.com/limingrui679-design/treasury-liability-matching/tree/main/product/validation",
+  "tag": "16 starting dates · Five liabilities",
+  "title": "What does a tradable portfolio cost?",
+  "lead": "Advancing five payments by 30 days changes the funding need. With $1,000 lots, the integer allocation beats rounding down and adding cash on 15 of 16 start dates. The median saving is $53.18.",
+  "source": "US Treasury · dated securities and curve snapshots · simulated execution",
+  "method": "Start from the continuous solution, then search integer lots and fund residual deficits with cash. Reprice candidate portfolios under three assumed quotes. Compare each feasible cost with a continuous lower bound over the full universe.",
+  "scope": "The candidate search supplies a feasible portfolio and a bound on the cost gap. A better integer portfolio may exist. Dealer markups and ticket charges are scenarios. Actual execution costs would require contemporaneous quotes.",
+  "views": [
+    {
+      "id": "base-quote",
+      "label": "Base quote",
+      "axis": "Median saving over rounding down",
+      "unit": "USD saved",
+      "note": "Buy markup 2.5 basis points. No fixed ticket fee. Rows show trade denominations.",
+      "question": "How much is reallocation worth?",
+      "read": "Here a larger minimum lot makes simple rounding more expensive. Assess whether the savings justify implementing a second allocation step.",
+      "rows": [
+        [
+          "$100",
+          8.21,
+          null,
+          null,
+          "Cheaper at 16 of 16 starts"
+        ],
+        [
+          "$1,000",
+          53.18,
+          null,
+          null,
+          "Cheaper at 15 of 16 starts"
+        ],
+        [
+          "$10,000",
+          548.73,
+          null,
+          null,
+          "Cheaper at 16 of 16 starts"
+        ]
+      ],
+      "goal": 50,
+      "step": 5,
+      "precision": 2,
+      "direction": "ge"
+    },
+    {
+      "id": "wide-quote",
+      "label": "Wide quote",
+      "axis": "Median saving with higher costs",
+      "unit": "USD saved",
+      "note": "Buy markup 25 basis points plus $25 per ticket. Same 16 start dates.",
+      "question": "Is the saving robust to fees?",
+      "read": "The median improvement remains positive across the three denominations. Each saving compares integer allocation to rounding under the same quote.",
+      "rows": [
+        [
+          "$100",
+          7.76,
+          null,
+          null,
+          "Cheaper at 15 of 16 starts"
+        ],
+        [
+          "$1,000",
+          49.79,
+          null,
+          null,
+          "Cheaper at 15 of 16 starts"
+        ],
+        [
+          "$10,000",
+          515.12,
+          null,
+          null,
+          "Cheaper at 15 of 16 starts"
+        ]
+      ],
+      "goal": 50,
+      "step": 5,
+      "precision": 2,
+      "direction": "ge"
+    },
+    {
+      "id": "cost-bound",
+      "label": "Cost bound",
+      "axis": "Largest gap above the continuous bound",
+      "unit": "USD gap",
+      "note": "Base quote. A smaller gap gives a tighter certificate of solution quality.",
+      "question": "How far could this be from optimal?",
+      "read": "The worst gap reflects the cost of indivisibility as well as the search. It bounds the possible saving from a better feasible solution.",
+      "rows": [
+        [
+          "$100",
+          7.28,
+          null,
+          null,
+          "Median gap $4.16"
+        ],
+        [
+          "$1,000",
+          84.67,
+          null,
+          null,
+          "Median gap $47.32"
+        ],
+        [
+          "$10,000",
+          705.74,
+          null,
+          null,
+          "Median gap $396.20"
+        ]
+      ],
+      "goal": 100,
+      "step": 5,
+      "precision": 2,
+      "direction": "le"
+    },
+    {
+      "id": "robust-choice",
+      "label": "Robust choice",
+      "axis": "Worst extra cost on the tested quote grid",
+      "unit": "USD regret",
+      "note": "For each lot size, compare a base-quote purchase with a minimax compromise.",
+      "question": "Would you change the initial portfolio?",
+      "read": "Regret compares a fixed purchase with the cheapest candidate under each quote. Compare both choices at the same lot size before paying to hedge execution risk.",
+      "rows": [
+        [
+          "$100 base",
+          268.17,
+          null,
+          null,
+          "12 starts keep the base solution across quotes"
+        ],
+        [
+          "$100 robust",
+          267.96,
+          null,
+          null,
+          "12 starts keep the base solution across quotes"
+        ],
+        [
+          "$1,000 base",
+          268.77,
+          null,
+          null,
+          "12 starts keep the base solution across quotes"
+        ],
+        [
+          "$1,000 robust",
+          265.61,
+          null,
+          null,
+          "12 starts keep the base solution across quotes"
+        ],
+        [
+          "$10,000 base",
+          266.59,
+          null,
+          null,
+          "12 starts keep the base solution across quotes"
+        ],
+        [
+          "$10,000 robust",
+          245.66,
+          null,
+          null,
+          "12 starts keep the base solution across quotes"
+        ]
+      ],
+      "goal": 300,
+      "step": 5,
+      "precision": 2,
+      "direction": "le"
+    }
+  ]
+}

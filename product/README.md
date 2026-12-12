@@ -79,3 +79,9 @@ Save a baseline in the relevant view, change one input and open **Compare**. Eac
 - **How much does one earlier payment cost?** Hold the issue date fixed. Advance one payment, then compare the funding premium and peak shortfall. Check the revised portfolio against every deadline.
 - **Which security fills the cash gap?** Keep the inception date fixed and inspect the same payment year before and after a change. Follow individual coupons and principal into cumulative cash.
 - **Why do separate costs differ from the joint cost?** Advance two payments together. Compare the shared premium with separate funding costs and check that the five allocated shares sum to the joint premium before rounding.
+
+## What does a tradable portfolio cost?
+
+Advancing five payments by 30 days changes the funding need. With $1,000 lots, the integer allocation beats rounding down and adding cash on 15 of 16 start dates. The median saving is $53.18.
+
+[Open the comparison](https://treasury-matching.limingrui2.chatgpt.site/?study=base-quote) · [Data and method](validation/README.md) · [Recomputed results](validation/results.json)
