@@ -95,3 +95,15 @@ Solve five payment constraints at each of 16 starts, on time and 30 days early, 
 Issue terms and historical curves are observed. Prices use fitted curves with an assumed markup. These hypothetical funding costs assume zero carry and no ticket fees.
 
 [Compare the results](https://treasury-matching.limingrui2.chatgpt.site/?replica=0.0) · [Reproduce the check](validation/replication/README.md) · [Aggregate results](validation/replication/results.json)
+
+## Do tiered spreads change the price of paying early?
+
+At the same mean markup, tiering raised the premium on eight dates and lowered it on eight. Paying early cost more in all 48 comparisons, with September 2018 retaining the largest local-to-continuous gap.
+
+Re-solve 32 schedules under each of three quote rules. At each start, rank securities by issue recency within tenor and group them by remaining maturity. Compare a flat 2.5 bp ask markup with tiers averaging 2.5 and 10 bp on the same issues.
+
+Issue dates, terms and yield curves are historical. Recency proxies liquidity. Spreads are stress assumptions. Turnover, actual dealer quotes and fill quality are unobserved.
+
+[Explore all 8 comparisons](https://treasury-matching.limingrui2.chatgpt.site/?test=0.0) · [Run the experiment](validation/extension/README.md) · [Inspect the results](validation/extension/results.json)
+
+Run `python3 product/validation/extension/views.py --check` from the repository root with Python 3.11+ to compare every chart with the checked results. Omit `--check` to rebuild the views.

@@ -1,0 +1,1395 @@
+{
+  "title": "Do tiered spreads change the price of paying early?",
+  "answer": "At the same mean markup, tiering raised the premium on eight dates and lowered it on eight. Paying early cost more in all 48 comparisons, with September 2018 retaining the largest local-to-continuous gap.",
+  "metric": "Median early-payment premium (basis points)",
+  "unit": " bp",
+  "digits": 3,
+  "rows": [
+    [
+      "Flat 2.5 bp",
+      14.50834,
+      "Largest early gap $84.67 on 2018-09-28"
+    ],
+    [
+      "Tiered 2.5 bp mean",
+      14.58157,
+      "Largest early gap $84.64 on 2018-09-28"
+    ],
+    [
+      "Tiered 10 bp mean",
+      15.17093,
+      "Largest early gap $89.05 on 2018-09-28"
+    ]
+  ],
+  "method": "Re-solve 32 schedules under each of three quote rules. At each start, rank securities by issue recency within tenor and group them by remaining maturity. Compare a flat 2.5 bp ask markup with tiers averaging 2.5 and 10 bp on the same issues.",
+  "boundary": "Issue dates, terms and yield curves are historical. Recency proxies liquidity. Spreads are stress assumptions. Turnover, actual dealer quotes and fill quality are unobserved.",
+  "source": "US Treasury auction terms and Federal Reserve nominal curves",
+  "sourceUrl": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/",
+  "details": {
+    "summary": {
+      "uniform": {
+        "largest_early": {
+          "local_lp_gap": [
+            "2018-09-28",
+            84.6673
+          ],
+          "lot_cost": [
+            "2018-09-28",
+            36.8267
+          ],
+          "search_loss": [
+            "2018-03-30",
+            53.1495
+          ],
+          "rebalance_gain": [
+            "2017-03-31",
+            0.0
+          ]
+        },
+        "median_premium_bp": 14.50834,
+        "positive_premiums": 16,
+        "premiums_higher_than_flat": 0,
+        "premiums_lower_than_flat": 0,
+        "median_paired_change_bp": 0.0,
+        "median_rebalance_gain": 0.0,
+        "rebalance_saves_over_cent": 0
+      },
+      "tiered": {
+        "largest_early": {
+          "local_lp_gap": [
+            "2018-09-28",
+            84.6427
+          ],
+          "lot_cost": [
+            "2017-09-29",
+            40.9003
+          ],
+          "search_loss": [
+            "2018-03-30",
+            54.8562
+          ],
+          "rebalance_gain": [
+            "2017-03-31",
+            17.5764
+          ]
+        },
+        "median_premium_bp": 14.58157,
+        "positive_premiums": 16,
+        "premiums_higher_than_flat": 8,
+        "premiums_lower_than_flat": 8,
+        "median_paired_change_bp": 0.00119,
+        "median_rebalance_gain": 0.1514,
+        "rebalance_saves_over_cent": 20
+      },
+      "wide": {
+        "largest_early": {
+          "local_lp_gap": [
+            "2018-09-28",
+            89.0469
+          ],
+          "lot_cost": [
+            "2017-09-29",
+            41.3446
+          ],
+          "search_loss": [
+            "2018-03-30",
+            59.9243
+          ],
+          "rebalance_gain": [
+            "2020-06-30",
+            114.189
+          ]
+        },
+        "median_premium_bp": 15.17093,
+        "positive_premiums": 16,
+        "premiums_higher_than_flat": 8,
+        "premiums_lower_than_flat": 8,
+        "median_paired_change_bp": 0.07278,
+        "median_rebalance_gain": 9.7621,
+        "rebalance_saves_over_cent": 28
+      }
+    },
+    "quarter_ends": [
+      {
+        "start": "2017-03-31",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 946575.1034,
+              "continuous": 946537.6798,
+              "local": 946602.0537,
+              "local_lp_gap": 64.3739,
+              "lot_cost": 37.4235,
+              "search_loss": 26.9503,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 948405.7504,
+              "continuous": 948383.2361,
+              "local": 948428.1101,
+              "local_lp_gap": 44.874,
+              "lot_cost": 22.5143,
+              "search_loss": 22.3597,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 19.35606,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 946542.817,
+              "continuous": 946517.6313,
+              "local": 946555.6947,
+              "local_lp_gap": 38.0634,
+              "lot_cost": 25.1857,
+              "search_loss": 12.8777,
+              "rebalance_gain": 0.1837
+            },
+            "early": {
+              "integer": 948367.7921,
+              "continuous": 948353.8122,
+              "local": 948384.7083,
+              "local_lp_gap": 30.8961,
+              "lot_cost": 13.9798,
+              "search_loss": 16.9162,
+              "rebalance_gain": 17.5764
+            },
+            "premium_bp": 19.29609,
+            "ask_markup_bp_range": [
+              0.97768,
+              3.71518
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 947155.0864,
+              "continuous": 947129.9664,
+              "local": 947167.566,
+              "local_lp_gap": 37.5996,
+              "lot_cost": 25.12,
+              "search_loss": 12.4796,
+              "rebalance_gain": 0.9703
+            },
+            "early": {
+              "integer": 948951.4269,
+              "continuous": 948935.8606,
+              "local": 948966.3638,
+              "local_lp_gap": 30.5032,
+              "lot_cost": 15.5663,
+              "search_loss": 14.937,
+              "rebalance_gain": 83.9223
+            },
+            "premium_bp": 18.99333,
+            "ask_markup_bp_range": [
+              3.91072,
+              14.86073
+            ]
+          }
+        }
+      },
+      {
+        "start": "2017-06-30",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 946649.3267,
+              "continuous": 946629.3645,
+              "local": 946673.466,
+              "local_lp_gap": 44.1015,
+              "lot_cost": 19.9622,
+              "search_loss": 24.1392,
+              "rebalance_gain": -0.0
+            },
+            "early": {
+              "integer": 948741.2667,
+              "continuous": 948721.4673,
+              "local": 948755.8973,
+              "local_lp_gap": 34.43,
+              "lot_cost": 19.7994,
+              "search_loss": 14.6306,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 22.11638,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 946619.1074,
+              "continuous": 946597.8479,
+              "local": 946642.0164,
+              "local_lp_gap": 44.1685,
+              "lot_cost": 21.2595,
+              "search_loss": 22.909,
+              "rebalance_gain": 0.7645
+            },
+            "early": {
+              "integer": 948704.7449,
+              "continuous": 948680.3784,
+              "local": 948714.8174,
+              "local_lp_gap": 34.4391,
+              "lot_cost": 24.3666,
+              "search_loss": 10.0725,
+              "rebalance_gain": 12.8567
+            },
+            "premium_bp": 22.04975,
+            "ask_markup_bp_range": [
+              0.9812,
+              3.72855
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 947234.7772,
+              "continuous": 947213.0929,
+              "local": 947256.9236,
+              "local_lp_gap": 43.8307,
+              "lot_cost": 21.6843,
+              "search_loss": 22.1464,
+              "rebalance_gain": 6.5391
+            },
+            "early": {
+              "integer": 949295.0187,
+              "continuous": 949268.4747,
+              "local": 949302.5543,
+              "local_lp_gap": 34.0796,
+              "lot_cost": 26.544,
+              "search_loss": 7.5356,
+              "rebalance_gain": 62.9564
+            },
+            "premium_bp": 21.78126,
+            "ask_markup_bp_range": [
+              3.92479,
+              14.9142
+            ]
+          }
+        }
+      },
+      {
+        "start": "2017-09-29",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 944729.4562,
+              "continuous": 944704.5402,
+              "local": 944730.4541,
+              "local_lp_gap": 25.9139,
+              "lot_cost": 24.916,
+              "search_loss": 0.9979,
+              "rebalance_gain": -0.0
+            },
+            "early": {
+              "integer": 946521.0308,
+              "continuous": 946489.2225,
+              "local": 946553.9324,
+              "local_lp_gap": 64.7099,
+              "lot_cost": 31.8084,
+              "search_loss": 32.9016,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 18.97744,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 944771.2206,
+              "continuous": 944746.3129,
+              "local": 944772.2048,
+              "local_lp_gap": 25.8919,
+              "lot_cost": 24.9076,
+              "search_loss": 0.9842,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 946498.5955,
+              "continuous": 946457.6952,
+              "local": 946522.5068,
+              "local_lp_gap": 64.8116,
+              "lot_cost": 40.9003,
+              "search_loss": 23.9113,
+              "rebalance_gain": 10.8
+            },
+            "premium_bp": 18.2974,
+            "ask_markup_bp_range": [
+              0.98102,
+              3.72787
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 945604.4334,
+              "continuous": 945579.9824,
+              "local": 945605.4742,
+              "local_lp_gap": 25.4918,
+              "lot_cost": 24.451,
+              "search_loss": 1.0408,
+              "rebalance_gain": 0.4446
+            },
+            "early": {
+              "integer": 947114.1474,
+              "continuous": 947072.8028,
+              "local": 947137.4888,
+              "local_lp_gap": 64.6861,
+              "lot_cost": 41.3446,
+              "search_loss": 23.3414,
+              "rebalance_gain": 70.0499
+            },
+            "premium_bp": 15.9918,
+            "ask_markup_bp_range": [
+              3.92407,
+              14.91148
+            ]
+          }
+        }
+      },
+      {
+        "start": "2017-12-29",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 935976.4017,
+              "continuous": 935932.5146,
+              "local": 935995.093,
+              "local_lp_gap": 62.5784,
+              "lot_cost": 43.887,
+              "search_loss": 18.6913,
+              "rebalance_gain": -0.0
+            },
+            "early": {
+              "integer": 937102.9205,
+              "continuous": 937077.1001,
+              "local": 937138.8613,
+              "local_lp_gap": 61.7613,
+              "lot_cost": 25.8204,
+              "search_loss": 35.9408,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 12.05505,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 935994.9004,
+              "continuous": 935950.9457,
+              "local": 936013.5678,
+              "local_lp_gap": 62.622,
+              "lot_cost": 43.9547,
+              "search_loss": 18.6673,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 937105.2481,
+              "continuous": 937079.394,
+              "local": 937141.0989,
+              "local_lp_gap": 61.7049,
+              "lot_cost": 25.8541,
+              "search_loss": 35.8508,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 11.882,
+            "ask_markup_bp_range": [
+              0.98156,
+              3.72993
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 936752.2035,
+              "continuous": 936708.0129,
+              "local": 936770.1933,
+              "local_lp_gap": 62.1804,
+              "lot_cost": 44.1906,
+              "search_loss": 17.9898,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 937814.8823,
+              "continuous": 937788.908,
+              "local": 937850.3007,
+              "local_lp_gap": 61.3927,
+              "lot_cost": 25.9743,
+              "search_loss": 35.4184,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 11.37189,
+            "ask_markup_bp_range": [
+              3.92625,
+              14.91973
+            ]
+          }
+        }
+      },
+      {
+        "start": "2018-03-30",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 923892.0612,
+              "continuous": 923876.5295,
+              "local": 923923.0524,
+              "local_lp_gap": 46.5229,
+              "lot_cost": 15.5317,
+              "search_loss": 30.9912,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 926063.4602,
+              "continuous": 926044.5887,
+              "local": 926116.6097,
+              "local_lp_gap": 72.021,
+              "lot_cost": 18.8715,
+              "search_loss": 53.1495,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 23.52493,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 923932.6612,
+              "continuous": 923917.1335,
+              "local": 923963.6328,
+              "local_lp_gap": 46.4993,
+              "lot_cost": 15.5277,
+              "search_loss": 30.9716,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 926063.6314,
+              "continuous": 926046.4852,
+              "local": 926118.4876,
+              "local_lp_gap": 72.0023,
+              "lot_cost": 17.1462,
+              "search_loss": 54.8562,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 23.08692,
+            "ask_markup_bp_range": [
+              0.98211,
+              3.73202
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 924747.2035,
+              "continuous": 924731.6797,
+              "local": 924777.624,
+              "local_lp_gap": 45.9443,
+              "lot_cost": 15.5238,
+              "search_loss": 30.4205,
+              "rebalance_gain": -0.0
+            },
+            "early": {
+              "integer": 926757.8899,
+              "continuous": 926746.5345,
+              "local": 926817.8142,
+              "local_lp_gap": 71.2797,
+              "lot_cost": 11.3554,
+              "search_loss": 59.9243,
+              "rebalance_gain": 0.629
+            },
+            "premium_bp": 21.78377,
+            "ask_markup_bp_range": [
+              3.92844,
+              14.92807
+            ]
+          }
+        }
+      },
+      {
+        "start": "2018-06-29",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 918172.8786,
+              "continuous": 918123.4525,
+              "local": 918203.1266,
+              "local_lp_gap": 79.6741,
+              "lot_cost": 49.4261,
+              "search_loss": 30.248,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 920857.433,
+              "continuous": 920821.0971,
+              "local": 920881.4763,
+              "local_lp_gap": 60.3792,
+              "lot_cost": 36.3359,
+              "search_loss": 24.0432,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 29.26799,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 918213.3264,
+              "continuous": 918163.936,
+              "local": 918243.5568,
+              "local_lp_gap": 79.6208,
+              "lot_cost": 49.3904,
+              "search_loss": 30.2304,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 920839.8127,
+              "continuous": 920802.15,
+              "local": 920862.5197,
+              "local_lp_gap": 60.3697,
+              "lot_cost": 37.6627,
+              "search_loss": 22.707,
+              "rebalance_gain": 0.0525
+            },
+            "premium_bp": 28.63491,
+            "ask_markup_bp_range": [
+              0.98328,
+              3.73645
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 919021.9454,
+              "continuous": 918973.807,
+              "local": 919052.866,
+              "local_lp_gap": 79.059,
+              "lot_cost": 48.1384,
+              "search_loss": 30.9206,
+              "rebalance_gain": 1.1807
+            },
+            "early": {
+              "integer": 921464.0467,
+              "continuous": 921435.7519,
+              "local": 921496.0239,
+              "local_lp_gap": 60.272,
+              "lot_cost": 28.2949,
+              "search_loss": 31.9772,
+              "rebalance_gain": 13.5769
+            },
+            "premium_bp": 26.62468,
+            "ask_markup_bp_range": [
+              3.9331,
+              14.94578
+            ]
+          }
+        }
+      },
+      {
+        "start": "2018-09-28",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 911579.2734,
+              "continuous": 911551.2199,
+              "local": 911643.5844,
+              "local_lp_gap": 92.3645,
+              "lot_cost": 28.0535,
+              "search_loss": 64.311,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 913790.5869,
+              "continuous": 913753.7601,
+              "local": 913838.4274,
+              "local_lp_gap": 84.6673,
+              "lot_cost": 36.8267,
+              "search_loss": 47.8405,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 24.29163,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 911593.319,
+              "continuous": 911569.5776,
+              "local": 911661.8978,
+              "local_lp_gap": 92.3202,
+              "lot_cost": 23.7414,
+              "search_loss": 68.5788,
+              "rebalance_gain": -0.0
+            },
+            "early": {
+              "integer": 913793.6953,
+              "continuous": 913756.8869,
+              "local": 913841.5297,
+              "local_lp_gap": 84.6427,
+              "lot_cost": 36.8084,
+              "search_loss": 47.8343,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 24.17149,
+            "ask_markup_bp_range": [
+              0.98443,
+              3.74084
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 912318.967,
+              "continuous": 912308.1433,
+              "local": 912399.9701,
+              "local_lp_gap": 91.8269,
+              "lot_cost": 10.8237,
+              "search_loss": 81.0031,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 914486.1205,
+              "continuous": 914449.0455,
+              "local": 914538.0924,
+              "local_lp_gap": 89.0469,
+              "lot_cost": 37.075,
+              "search_loss": 51.9719,
+              "rebalance_gain": 2.0559
+            },
+            "premium_bp": 23.80653,
+            "ask_markup_bp_range": [
+              3.93773,
+              14.96337
+            ]
+          }
+        }
+      },
+      {
+        "start": "2018-12-31",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 923955.0366,
+              "continuous": 923924.7241,
+              "local": 923983.7946,
+              "local_lp_gap": 59.0706,
+              "lot_cost": 30.3125,
+              "search_loss": 28.758,
+              "rebalance_gain": -0.0
+            },
+            "early": {
+              "integer": 925240.4406,
+              "continuous": 925212.486,
+              "local": 925262.2592,
+              "local_lp_gap": 49.7732,
+              "lot_cost": 27.9546,
+              "search_loss": 21.8186,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 13.93891,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 923928.6691,
+              "continuous": 923902.6549,
+              "local": 923973.4576,
+              "local_lp_gap": 70.8027,
+              "lot_cost": 26.0142,
+              "search_loss": 44.7885,
+              "rebalance_gain": 7.0849
+            },
+            "early": {
+              "integer": 925243.0119,
+              "continuous": 925215.1009,
+              "local": 925264.9053,
+              "local_lp_gap": 49.8044,
+              "lot_cost": 27.911,
+              "search_loss": 21.8934,
+              "rebalance_gain": -0.0
+            },
+            "premium_bp": 14.25272,
+            "ask_markup_bp_range": [
+              1.27288,
+              3.72072
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 924484.3372,
+              "continuous": 924459.7439,
+              "local": 924497.1093,
+              "local_lp_gap": 37.3654,
+              "lot_cost": 24.5933,
+              "search_loss": 12.7721,
+              "rebalance_gain": 86.3623
+            },
+            "early": {
+              "integer": 925938.5625,
+              "continuous": 925916.6814,
+              "local": 925966.163,
+              "local_lp_gap": 49.4816,
+              "lot_cost": 21.8811,
+              "search_loss": 27.6005,
+              "rebalance_gain": 5.9183
+            },
+            "premium_bp": 15.76961,
+            "ask_markup_bp_range": [
+              5.09151,
+              14.88287
+            ]
+          }
+        }
+      },
+      {
+        "start": "2019-03-29",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 930592.0118,
+              "continuous": 930563.1228,
+              "local": 930621.3288,
+              "local_lp_gap": 58.2059,
+              "lot_cost": 28.8889,
+              "search_loss": 29.317,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 932149.0936,
+              "continuous": 932128.4372,
+              "local": 932171.7777,
+              "local_lp_gap": 43.3405,
+              "lot_cost": 20.6564,
+              "search_loss": 22.6841,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 16.75278,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 930590.3805,
+              "continuous": 930568.2529,
+              "local": 930624.987,
+              "local_lp_gap": 56.7341,
+              "lot_cost": 22.1276,
+              "search_loss": 34.6065,
+              "rebalance_gain": 4.408
+            },
+            "early": {
+              "integer": 932153.2582,
+              "continuous": 932132.5881,
+              "local": 932175.8623,
+              "local_lp_gap": 43.2741,
+              "lot_cost": 20.6701,
+              "search_loss": 22.604,
+              "rebalance_gain": -0.0
+            },
+            "premium_bp": 16.81514,
+            "ask_markup_bp_range": [
+              0.98558,
+              3.74521
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 931249.9444,
+              "continuous": 931222.5143,
+              "local": 931279.3185,
+              "local_lp_gap": 56.8042,
+              "lot_cost": 27.4301,
+              "search_loss": 29.3741,
+              "rebalance_gain": 50.9434
+            },
+            "early": {
+              "integer": 932851.7025,
+              "continuous": 932832.1309,
+              "local": 932886.9369,
+              "local_lp_gap": 54.806,
+              "lot_cost": 19.5716,
+              "search_loss": 35.2344,
+              "rebalance_gain": 12.985
+            },
+            "premium_bp": 17.23345,
+            "ask_markup_bp_range": [
+              3.94233,
+              14.98084
+            ]
+          }
+        }
+      },
+      {
+        "start": "2019-06-28",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 945243.5637,
+              "continuous": 945216.8721,
+              "local": 945275.6718,
+              "local_lp_gap": 58.7997,
+              "lot_cost": 26.6917,
+              "search_loss": 32.1081,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 946667.316,
+              "continuous": 946641.1311,
+              "local": 946680.6014,
+              "local_lp_gap": 39.4703,
+              "lot_cost": 26.1849,
+              "search_loss": 13.2854,
+              "rebalance_gain": -0.0
+            },
+            "premium_bp": 15.07777,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 945263.1213,
+              "continuous": 945236.3855,
+              "local": 945295.2242,
+              "local_lp_gap": 58.8387,
+              "lot_cost": 26.7358,
+              "search_loss": 32.1029,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 946671.0716,
+              "continuous": 946644.8502,
+              "local": 946684.279,
+              "local_lp_gap": 39.4288,
+              "lot_cost": 26.2214,
+              "search_loss": 13.2074,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 14.91042,
+            "ask_markup_bp_range": [
+              0.9844,
+              3.74071
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 946028.3431,
+              "continuous": 946002.4907,
+              "local": 946063.2551,
+              "local_lp_gap": 60.7644,
+              "lot_cost": 25.8525,
+              "search_loss": 34.9119,
+              "rebalance_gain": 2.2063
+            },
+            "early": {
+              "integer": 947392.0237,
+              "continuous": 947365.8108,
+              "local": 947404.8559,
+              "local_lp_gap": 39.0451,
+              "lot_cost": 26.2129,
+              "search_loss": 12.8322,
+              "rebalance_gain": 0.1359
+            },
+            "premium_bp": 14.4416,
+            "ask_markup_bp_range": [
+              3.93759,
+              14.96285
+            ]
+          }
+        }
+      },
+      {
+        "start": "2019-09-30",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 950096.9664,
+              "continuous": 950079.9612,
+              "local": 950130.0312,
+              "local_lp_gap": 50.0701,
+              "lot_cost": 17.0052,
+              "search_loss": 33.0649,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 951404.9468,
+              "continuous": 951389.3819,
+              "local": 951439.8277,
+              "local_lp_gap": 50.4457,
+              "lot_cost": 15.5649,
+              "search_loss": 34.8808,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 13.77652,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 950080.4831,
+              "continuous": 950059.8946,
+              "local": 950099.5597,
+              "local_lp_gap": 39.6652,
+              "lot_cost": 20.5885,
+              "search_loss": 19.0766,
+              "rebalance_gain": 19.0772
+            },
+            "early": {
+              "integer": 951405.4037,
+              "continuous": 951388.0062,
+              "local": 951441.1133,
+              "local_lp_gap": 53.1071,
+              "lot_cost": 17.3975,
+              "search_loss": 35.7096,
+              "rebalance_gain": 0.2719
+            },
+            "premium_bp": 13.95494,
+            "ask_markup_bp_range": [
+              1.27544,
+              3.72821
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 950718.3993,
+              "continuous": 950697.8151,
+              "local": 950737.0443,
+              "local_lp_gap": 39.2292,
+              "lot_cost": 20.5842,
+              "search_loss": 18.645,
+              "rebalance_gain": 101.3374
+            },
+            "early": {
+              "integer": 952101.9281,
+              "continuous": 952083.14,
+              "local": 952135.8245,
+              "local_lp_gap": 52.6845,
+              "lot_cost": 18.7881,
+              "search_loss": 33.8963,
+              "rebalance_gain": 19.3081
+            },
+            "premium_bp": 14.57224,
+            "ask_markup_bp_range": [
+              5.10176,
+              14.91284
+            ]
+          }
+        }
+      },
+      {
+        "start": "2019-12-31",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 948417.1045,
+              "continuous": 948394.4236,
+              "local": 948432.861,
+              "local_lp_gap": 38.4374,
+              "lot_cost": 22.6809,
+              "search_loss": 15.7565,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 949522.1673,
+              "continuous": 949500.2782,
+              "local": 949554.2487,
+              "local_lp_gap": 53.9705,
+              "lot_cost": 21.8891,
+              "search_loss": 32.0814,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 11.6658,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 948365.6811,
+              "continuous": 948342.6515,
+              "local": 948381.1319,
+              "local_lp_gap": 38.4804,
+              "lot_cost": 23.0296,
+              "search_loss": 15.4508,
+              "rebalance_gain": 0.5676
+            },
+            "early": {
+              "integer": 949519.1446,
+              "continuous": 949493.6308,
+              "local": 949547.5953,
+              "local_lp_gap": 53.9645,
+              "lot_cost": 25.5138,
+              "search_loss": 28.4507,
+              "rebalance_gain": 5.8576
+            },
+            "premium_bp": 12.17675,
+            "ask_markup_bp_range": [
+              1.27156,
+              3.71686
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 948918.7893,
+              "continuous": 948898.4532,
+              "local": 948936.5629,
+              "local_lp_gap": 38.1098,
+              "lot_cost": 20.3361,
+              "search_loss": 17.7736,
+              "rebalance_gain": 6.0268
+            },
+            "early": {
+              "integer": 950208.1245,
+              "continuous": 950185.6358,
+              "local": 950239.1477,
+              "local_lp_gap": 53.5119,
+              "lot_cost": 22.4887,
+              "search_loss": 31.0233,
+              "rebalance_gain": 37.345
+            },
+            "premium_bp": 13.6111,
+            "ask_markup_bp_range": [
+              5.08622,
+              14.86742
+            ]
+          }
+        }
+      },
+      {
+        "start": "2020-03-31",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 988058.6042,
+              "continuous": 988054.6611,
+              "local": 988065.6532,
+              "local_lp_gap": 10.9921,
+              "lot_cost": 3.9431,
+              "search_loss": 7.049,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 988473.711,
+              "continuous": 988467.7185,
+              "local": 988478.7161,
+              "local_lp_gap": 10.9976,
+              "lot_cost": 5.9925,
+              "search_loss": 5.0051,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 4.20286,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 988013.8516,
+              "continuous": 988009.3792,
+              "local": 988020.2982,
+              "local_lp_gap": 10.919,
+              "lot_cost": 4.4724,
+              "search_loss": 6.4466,
+              "rebalance_gain": 0.7656
+            },
+            "early": {
+              "integer": 988446.6067,
+              "continuous": 988439.0341,
+              "local": 988450.1557,
+              "local_lp_gap": 11.1215,
+              "lot_cost": 7.5725,
+              "search_loss": 3.549,
+              "rebalance_gain": 0.1709
+            },
+            "premium_bp": 4.38154,
+            "ask_markup_bp_range": [
+              0.98614,
+              3.74733
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 988528.0058,
+              "continuous": 988523.3279,
+              "local": 988530.6089,
+              "local_lp_gap": 7.281,
+              "lot_cost": 4.6779,
+              "search_loss": 2.6031,
+              "rebalance_gain": 95.5095
+            },
+            "early": {
+              "integer": 989054.4726,
+              "continuous": 989044.6423,
+              "local": 989055.5365,
+              "local_lp_gap": 10.8942,
+              "lot_cost": 9.8303,
+              "search_loss": 1.0639,
+              "rebalance_gain": 52.6738
+            },
+            "premium_bp": 5.33035,
+            "ask_markup_bp_range": [
+              3.94455,
+              14.9893
+            ]
+          }
+        }
+      },
+      {
+        "start": "2020-06-30",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 992167.7035,
+              "continuous": 992165.6214,
+              "local": 992169.8142,
+              "local_lp_gap": 4.1928,
+              "lot_cost": 2.0821,
+              "search_loss": 2.1107,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 992563.3947,
+              "continuous": 992558.4104,
+              "local": 992567.7281,
+              "local_lp_gap": 9.3177,
+              "lot_cost": 4.9843,
+              "search_loss": 4.3334,
+              "rebalance_gain": -0.0
+            },
+            "premium_bp": 3.98951,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 992118.5184,
+              "continuous": 992116.6971,
+              "local": 992119.0845,
+              "local_lp_gap": 2.3874,
+              "lot_cost": 1.8213,
+              "search_loss": 0.5661,
+              "rebalance_gain": 4.5183
+            },
+            "early": {
+              "integer": 992559.5776,
+              "continuous": 992554.8961,
+              "local": 992564.2356,
+              "local_lp_gap": 9.3395,
+              "lot_cost": 4.6815,
+              "search_loss": 4.658,
+              "rebalance_gain": 0.1319
+            },
+            "premium_bp": 4.44693,
+            "ask_markup_bp_range": [
+              0.9896,
+              3.76047
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 992623.9549,
+              "continuous": 992621.656,
+              "local": 992623.9891,
+              "local_lp_gap": 2.3332,
+              "lot_cost": 2.299,
+              "search_loss": 0.0342,
+              "rebalance_gain": 109.021
+            },
+            "early": {
+              "integer": 993178.6993,
+              "continuous": 993175.8556,
+              "local": 993179.217,
+              "local_lp_gap": 3.3614,
+              "lot_cost": 2.8437,
+              "search_loss": 0.5177,
+              "rebalance_gain": 114.189
+            },
+            "premium_bp": 5.59315,
+            "ask_markup_bp_range": [
+              3.95839,
+              15.04189
+            ]
+          }
+        }
+      },
+      {
+        "start": "2020-09-30",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 992923.7126,
+              "continuous": 992921.072,
+              "local": 992927.478,
+              "local_lp_gap": 6.406,
+              "lot_cost": 2.6407,
+              "search_loss": 3.7654,
+              "rebalance_gain": 0.0
+            },
+            "early": {
+              "integer": 993361.6292,
+              "continuous": 993358.4969,
+              "local": 993368.7424,
+              "local_lp_gap": 10.2455,
+              "lot_cost": 3.1323,
+              "search_loss": 7.1132,
+              "rebalance_gain": -0.0
+            },
+            "premium_bp": 4.4117,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 992844.1376,
+              "continuous": 992840.711,
+              "local": 992847.1745,
+              "local_lp_gap": 6.4635,
+              "lot_cost": 3.4266,
+              "search_loss": 3.0368,
+              "rebalance_gain": 0.0684
+            },
+            "early": {
+              "integer": 993334.3464,
+              "continuous": 993331.5338,
+              "local": 993341.771,
+              "local_lp_gap": 10.2372,
+              "lot_cost": 2.8126,
+              "search_loss": 7.4246,
+              "rebalance_gain": 1.9634
+            },
+            "premium_bp": 4.93851,
+            "ask_markup_bp_range": [
+              0.9896,
+              3.76047
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 993348.3224,
+              "continuous": 993344.1328,
+              "local": 993350.3525,
+              "local_lp_gap": 6.2197,
+              "lot_cost": 4.1896,
+              "search_loss": 2.0301,
+              "rebalance_gain": 1.8704
+            },
+            "early": {
+              "integer": 993953.6495,
+              "continuous": 993949.0811,
+              "local": 993954.0918,
+              "local_lp_gap": 5.0106,
+              "lot_cost": 4.5684,
+              "search_loss": 0.4423,
+              "rebalance_gain": 51.5369
+            },
+            "premium_bp": 6.09824,
+            "ask_markup_bp_range": [
+              3.95839,
+              15.04189
+            ]
+          }
+        }
+      },
+      {
+        "start": "2020-12-31",
+        "scenarios": {
+          "uniform": {
+            "original": {
+              "integer": 991421.2914,
+              "continuous": 991418.1135,
+              "local": 991421.2914,
+              "local_lp_gap": 3.1779,
+              "lot_cost": 3.1779,
+              "search_loss": 0.0,
+              "rebalance_gain": -0.0
+            },
+            "early": {
+              "integer": 991873.748,
+              "continuous": 991868.2192,
+              "local": 991878.9552,
+              "local_lp_gap": 10.736,
+              "lot_cost": 5.5288,
+              "search_loss": 5.2072,
+              "rebalance_gain": 0.0
+            },
+            "premium_bp": 4.56531,
+            "ask_markup_bp_range": [
+              2.5,
+              2.5
+            ]
+          },
+          "tiered": {
+            "original": {
+              "integer": 991355.0551,
+              "continuous": 991352.2612,
+              "local": 991355.4967,
+              "local_lp_gap": 3.2354,
+              "lot_cost": 2.7938,
+              "search_loss": 0.4416,
+              "rebalance_gain": 0.4416
+            },
+            "early": {
+              "integer": 991821.6043,
+              "continuous": 991815.2414,
+              "local": 991826.0025,
+              "local_lp_gap": 10.7611,
+              "lot_cost": 6.3629,
+              "search_loss": 4.3982,
+              "rebalance_gain": 0.0829
+            },
+            "premium_bp": 4.7075,
+            "ask_markup_bp_range": [
+              0.98211,
+              3.73202
+            ]
+          },
+          "wide": {
+            "original": {
+              "integer": 991870.5218,
+              "continuous": 991867.933,
+              "local": 991870.5218,
+              "local_lp_gap": 2.5889,
+              "lot_cost": 2.5889,
+              "search_loss": -0.0,
+              "rebalance_gain": 30.6372
+            },
+            "early": {
+              "integer": 992408.7358,
+              "continuous": 992400.0232,
+              "local": 992410.5904,
+              "local_lp_gap": 10.5672,
+              "lot_cost": 8.7126,
+              "search_loss": 1.8545,
+              "rebalance_gain": 0.4885
+            },
+            "premium_bp": 5.4306,
+            "ask_markup_bp_range": [
+              3.92844,
+              14.92807
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
