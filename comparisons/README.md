@@ -16,7 +16,9 @@ The reference uses QuantLib 1.44. The result is a comparison of explicit calenda
 
 Install the reference environment with `python -m pip install -r comparisons/requirements.txt`. From the repository root, run `python -m comparisons.check`. The command recomputes every row of the public comparison.
 
-To regenerate the full calendar replay, install the main project requirements in addition to QuantLib and run `python -m comparisons.calendar_sensitivity`. All 900 portfolio configurations use the original mandate for the relevant portfolio.
+Run `python -m comparisons.calendar_sensitivity --check` in the reference environment to verify 900 mandates and 2,700 changes without overwriting the published CSV. The original and Federal Reserve calendars share the same liability dates and portfolio keys. The check rejects missing or repeated keys, nonfinite amounts and a change outside its published rounding interval. It compares each unrounded delta with the six-decimal value, allowing half of the last displayed unit plus USD 0.000000001 for floating-point subtraction.
+
+For example, the 2016-06-30 design portfolio with the duration policy, parallel rate increase and full funding produced an ending surplus change of approximately −0.657623500016 in one replay. The saved figure is −0.657623. Subtracting unrounded balances places the result within USD 0.000000000016 of the rounding boundary. Comparing formatted text would flag the final digit and signed zeros. A shift of a full displayed unit in an unrounded result still fails. To regenerate the CSV deliberately, omit `--check`.
 
 [Upstream project](https://github.com/lballabio/QuantLib) · [Upstream source snapshot inspected](https://github.com/lballabio/QuantLib/tree/cead61b36a3ed9c9d123a65bca4f11298bdb82ce)
 
