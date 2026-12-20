@@ -6,6 +6,24 @@ Move payments earlier, inspect the bonds needed to cover each date and divide th
 
 [![Funding calendar · desktop screenshot](screens/desktop.png)](https://treasury-matching.limingrui2.chatgpt.site/#calendar)
 
+## Which dates change the auction comparison?
+
+[January–September](https://treasury-matching.limingrui2.chatgpt.site/?view=auctions&from=1&to=9&term=all&method=frozen#calendar) · [October–November](https://treasury-matching.limingrui2.chatgpt.site/?view=auctions&from=10&to=11&term=all&method=frozen#calendar) · [All 55 issues](https://treasury-matching.limingrui2.chatgpt.site/?view=auctions#calendar)
+
+The correction subtracts the median signed error on four earlier issues of the same original maturity. Freeze the history at December 2025 or update it after each auction. The first 44 issues favour the frozen correction by $0.0236 in mean absolute error per $100 face. The next 11 favour the unadjusted curve by $0.1128. Pooling the two periods leaves the correction $0.0037 worse on average.
+
+Filter the 66 contiguous month ranges by ten maturity groupings and two histories. Of 1,320 settings, 82 have no qualifying issue. The page suppresses empty exports. The month deletion range holds the original dated histories fixed and drops only months with observations. Positive trace bars mean the correction brought the mark closer to the observed price.
+
+[Issue terms, yields and errors](https://github.com/limingrui679-design/treasury-liability-matching/tree/5ef8c12aa92bdbbfa7c4d1adc1350d61c75baa12/comparisons/auction_history) · [Coupon and dated-history replay](decisions/check.py)
+
+The comparison uses historical observations and the final coupon. The same-day curve provides a later reference. Marks are retrospective estimates, with no change to the existing liability portfolios.
+
+Open **View rows** for the underlying values. **Share view** opens a link with only the study settings. **Export CSV** downloads the visible comparison.
+
+From `product/`, run `python3 decisions/check.py` with Python 3.11+ to verify the public data against the repository. `npm test` runs this check. `npm run test:browser` exercises every setting at mobile and desktop widths, then checks exported rows against the table.
+
+[![Interactive comparison with the starting settings](screens/decisions.png)](https://treasury-matching.limingrui2.chatgpt.site/?view=auctions#calendar)
+
 ## Try it
 
 Start on 28 September 2018 and move all five payments forward by 30 days. Funding rises from $911,551.22 to $913,753.76. Look up year three’s 6.05096 basis point share, then reset every advance to zero and check that the premium disappears.

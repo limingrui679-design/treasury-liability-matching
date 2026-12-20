@@ -4,6 +4,8 @@
 
 Move payments earlier, inspect the bonds needed to cover each date and divide the incremental cost across payments.
 
+[Move the last auction month](https://treasury-matching.limingrui2.chatgpt.site/?view=auctions#calendar). A frozen correction helps through September 2026. Adding the eleven original issues from October and November reverses the comparison.
+
 <details>
 <summary>Preview on desktop and mobile</summary>
 
