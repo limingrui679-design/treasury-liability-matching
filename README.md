@@ -33,6 +33,8 @@ At the September 2018 inception, advancing all five deadlines by 30 days cost 24
 
 ## Do the marks hold up in later auctions?
 
+**Does a correction travel to new auctions?** On 44 original issues through September 2026, a correction frozen at year-end 2025 lowered average absolute error from $0.289 to $0.266 per $100 face. Adding October and November reversed the comparison. [Inspect all 55 dated estimates and their independent yield checks](comparisons/auction_history/).
+
 On 238 new issues in 2022–2025, the median absolute difference from the auction price was $0.103 per $100 face. The figure rose to $0.736 among longer-term issues. [Compare prior and auction-date curves, with a check against the 333 original prices](comparisons/auction_transfer/).
 
 ## Reproduce

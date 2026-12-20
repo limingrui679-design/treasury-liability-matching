@@ -34,3 +34,7 @@ jobs:
           diff -u showcase/decision-audit.csv "$RUNNER_TEMP/decision-audit.csv"
       - name: Check two dated valuations of later Treasury auctions
         run: python -m comparisons.auction_transfer.audit
+      - name: Reconcile award yields and replay sequential 2026 marks
+        run: |
+          python -m comparisons.auction_history.quotes
+          python -m comparisons.auction_history.audit

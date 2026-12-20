@@ -1,0 +1,31 @@
+{
+  "fiscal_data_reconciliation": {
+    "downloaded_rows": 81,
+    "exclusions_and_kept": {
+      "eligible": 44,
+      "floating_rate": 3,
+      "inflation_linked": 4,
+      "reopening": 30
+    },
+    "normalized_sha256": "198b1b7ddb5265264b1bb4b762788034f0f86e9a082ccdb0c7646fef5bf87365",
+    "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?fields=cusip%2Csecurity_type%2Csecurity_term%2Cauction_date%2Cissue_date%2Cmaturity_date%2Cdated_date%2Cfirst_int_payment_date%2Cfirst_int_period%2Cint_rate%2Cint_payment_frequency%2Cinflation_index_security%2Cfloating_rate%2Creopening%2Ccallable%2Cprice_per100%2Caccrued_int_per1000%2Cstd_int_payment_per1000%2Cannouncemt_date&filter=security_type%3Ain%3A(Note%2CBond)%2Cauction_date%3Agte%3A2026-01-01%2Cauction_date%3Alte%3A2026-09-30&sort=auction_date%2Ccusip&page%5Bsize%5D=10000"
+  },
+  "new_curve_rows": 228,
+  "previous_curve_rows_reconciled": 2499,
+  "retained": 55,
+  "sha256": {
+    "curves.csv": "99c61d33533f46ec67f23d842ae5e704f883a2d5b6d37b70dcc60903dbe8a915",
+    "overlap.csv": "198b1b7ddb5265264b1bb4b762788034f0f86e9a082ccdb0c7646fef5bf87365",
+    "terms.csv": "645bf09cd71e8b8fd20d5e0d798706ed23f8414efccbb8cbdb1dd5089c3be848"
+  },
+  "sources": {
+    "2026q3.json": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?fields=cusip%2Csecurity_type%2Csecurity_term%2Cauction_date%2Cissue_date%2Cmaturity_date%2Cdated_date%2Cfirst_int_payment_date%2Cfirst_int_period%2Cint_rate%2Cint_payment_frequency%2Cinflation_index_security%2Cfloating_rate%2Creopening%2Ccallable%2Cprice_per100%2Caccrued_int_per1000%2Cstd_int_payment_per1000%2Cannouncemt_date&filter=security_type%3Ain%3A(Note%2CBond)%2Cauction_date%3Agte%3A2026-01-01%2Cauction_date%3Alte%3A2026-09-30&sort=auction_date%2Ccusip&page%5Bsize%5D=10000",
+    "Bond.json": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&type=Bond&startDate=2026-01-01&endDate=2026-11-30&dateField=auctionDate",
+    "Note.json": "https://www.treasurydirect.gov/TA_WS/securities/search?format=json&type=Note&startDate=2026-01-01&endDate=2026-11-30&dateField=auctionDate",
+    "fed.csv": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv"
+  },
+  "treasury_direct_rows": {
+    "Bond": 22,
+    "Note": 55
+  }
+}

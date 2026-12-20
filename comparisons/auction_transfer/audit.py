@@ -25,14 +25,14 @@ SOURCE = (
 )
 
 
-def snapshot(blob):
+def snapshot(blob, *, start="2022-01-01", end="2025-12-31", url=SOURCE):
     raw = json.loads(blob)
     if len(raw["data"]) != raw["meta"]["total-count"]:
         raise ValueError("incomplete history")
     selected = []
     counts = Counter()
     for row in raw["data"]:
-        if not "2022-01-01" <= row["auction_date"] <= "2025-12-31":
+        if not start <= row["auction_date"] <= end:
             raise ValueError("out-of-period award")
         if row["reopening"] != "No":
             counts["reopening"] += 1
@@ -59,7 +59,7 @@ def snapshot(blob):
     w.writerows(sorted(selected, key=lambda x: (x["auction_date"], x["cusip"])))
     terms = output.getvalue()
     manifest = {
-        "url": SOURCE,
+        "url": url,
         "downloaded_rows": len(raw["data"]),
         "exclusions_and_kept": counts,
         "normalized_sha256": hashlib.sha256(terms.encode()).hexdigest(),
