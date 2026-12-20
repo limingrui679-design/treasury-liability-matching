@@ -31,6 +31,10 @@ Across the 16 starts, the joint 30-day premium had a median of 14.52 bp. A separ
 
 At the September 2018 inception, advancing all five deadlines by 30 days cost 24.19526 basis points. Pricing the third deadline alone gave 6.53391 bp. Averaging its incremental cost over every order of moving the five deadlines allocated 6.05096 bp to it, with contributions ranging from 5.53212 to 6.58663 bp. [Inspect the comparison](https://limingrui679-design.github.io/treasury-liability-matching/#decision-audit) · [Reproduce](comparisons/payment_contributions.py)
 
+## Do the marks hold up in later auctions?
+
+On 238 new issues in 2022–2025, the median absolute difference from the auction price was $0.103 per $100 face. The figure rose to $0.736 among longer-term issues. [Compare prior and auction-date curves, with a check against the 333 original prices](comparisons/auction_transfer/).
+
 ## Reproduce
 
 ```sh

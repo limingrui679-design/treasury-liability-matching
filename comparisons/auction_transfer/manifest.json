@@ -1,0 +1,11 @@
+{
+  "downloaded_rows": 433,
+  "exclusions_and_kept": {
+    "eligible": 238,
+    "floating_rate": 16,
+    "inflation_linked": 20,
+    "reopening": 159
+  },
+  "normalized_sha256": "41b8bcd211112627e18189fc0cd7123ffdeee6fa503b389641e6f8fe3193aa7a",
+  "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?fields=cusip%2Csecurity_type%2Csecurity_term%2Cauction_date%2Cissue_date%2Cmaturity_date%2Cdated_date%2Cfirst_int_payment_date%2Cfirst_int_period%2Cint_rate%2Cint_payment_frequency%2Cinflation_index_security%2Cfloating_rate%2Creopening%2Ccallable%2Cprice_per100%2Caccrued_int_per1000%2Cstd_int_payment_per1000%2Cannouncemt_date&filter=security_type%3Ain%3A(Note%2CBond)%2Cauction_date%3Agte%3A2022-01-01%2Cauction_date%3Alte%3A2025-12-31&sort=auction_date%2Ccusip&page%5Bsize%5D=10000"
+}
